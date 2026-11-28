@@ -1,31 +1,31 @@
 {
  "all": {
-  "trades": 789,
-  "win_rate": 0.412,
-  "avg_win_R": 1.89,
+  "trades": 783,
+  "win_rate": 0.409,
+  "avg_win_R": 1.92,
   "avg_loss_R": -1.02,
   "profit_factor": 1.3,
-  "expectancy_R": 0.182,
-  "max_drawdown_R": 21.93,
+  "expectancy_R": 0.183,
+  "max_drawdown_R": 22.41,
   "sharpe_per_trade": 0.12
  },
  "in_sample_first_half": {
-  "trades": 395,
-  "win_rate": 0.435,
-  "avg_win_R": 1.77,
-  "avg_loss_R": -1.01,
-  "profit_factor": 1.35,
-  "expectancy_R": 0.2,
-  "max_drawdown_R": 14.11,
-  "sharpe_per_trade": 0.14
+  "trades": 392,
+  "win_rate": 0.426,
+  "avg_win_R": 1.82,
+  "avg_loss_R": -1.02,
+  "profit_factor": 1.33,
+  "expectancy_R": 0.192,
+  "max_drawdown_R": 14.59,
+  "sharpe_per_trade": 0.13
  },
  "out_of_sample_second_half": {
-  "trades": 394,
-  "win_rate": 0.388,
+  "trades": 391,
+  "win_rate": 0.391,
   "avg_win_R": 2.03,
   "avg_loss_R": -1.02,
-  "profit_factor": 1.26,
-  "expectancy_R": 0.165,
+  "profit_factor": 1.28,
+  "expectancy_R": 0.173,
   "max_drawdown_R": 15.57,
   "sharpe_per_trade": 0.1
  },
