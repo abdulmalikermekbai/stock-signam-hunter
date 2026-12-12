@@ -1,32 +1,32 @@
 {
  "all": {
-  "trades": 788,
-  "win_rate": 0.415,
-  "avg_win_R": 1.9,
-  "avg_loss_R": -1.02,
-  "profit_factor": 1.33,
-  "expectancy_R": 0.195,
-  "max_drawdown_R": 22.66,
+  "trades": 773,
+  "win_rate": 0.406,
+  "avg_win_R": 1.98,
+  "avg_loss_R": -1.01,
+  "profit_factor": 1.34,
+  "expectancy_R": 0.203,
+  "max_drawdown_R": 23.93,
   "sharpe_per_trade": 0.12
  },
  "in_sample_first_half": {
-  "trades": 396,
-  "win_rate": 0.437,
-  "avg_win_R": 1.78,
+  "trades": 387,
+  "win_rate": 0.424,
+  "avg_win_R": 1.91,
   "avg_loss_R": -1.01,
-  "profit_factor": 1.36,
-  "expectancy_R": 0.208,
-  "max_drawdown_R": 15.85,
-  "sharpe_per_trade": 0.14
+  "profit_factor": 1.39,
+  "expectancy_R": 0.226,
+  "max_drawdown_R": 16.08,
+  "sharpe_per_trade": 0.13
  },
  "out_of_sample_second_half": {
-  "trades": 392,
-  "win_rate": 0.393,
-  "avg_win_R": 2.04,
-  "avg_loss_R": -1.02,
-  "profit_factor": 1.3,
-  "expectancy_R": 0.183,
-  "max_drawdown_R": 14.56,
+  "trades": 386,
+  "win_rate": 0.389,
+  "avg_win_R": 2.06,
+  "avg_loss_R": -1.01,
+  "profit_factor": 1.29,
+  "expectancy_R": 0.181,
+  "max_drawdown_R": 14.71,
   "sharpe_per_trade": 0.11
  },
  "note": "Только технический сетап; без фундамента/халяль/новостей. Не гарантия будущих результатов."
