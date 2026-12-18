@@ -1,35 +1,440 @@
 {
  "signals": [
   {
-   "ticker": "REGN",
-   "name": "Regeneron Pharmaceuticals, Inc.",
-   "generated_at": "2026-12-17T01:54:00.769078+00:00",
-   "composite": 77.5,
+   "ticker": "SHOP",
+   "name": "Shopify Inc.",
+   "generated_at": "2026-12-18T00:58:05.156452+00:00",
+   "composite": 79.8,
    "scores": {
     "technical": 93,
-    "fundamental": 91,
+    "fundamental": 100,
     "news": 50,
     "accumulation": 36
    },
    "technical": {
     "ok": true,
     "ind": {
-     "price": 1010.46,
-     "atr": 27.752,
-     "atr_pct": 2.75,
-     "ema20": 996.67,
-     "ema50": 928.83,
-     "ema200": 798.93,
-     "vwap20": 995.15,
-     "rsi": 58.1,
-     "rel_volume": 0.83,
+     "price": 166.63,
+     "atr": 8.841,
+     "atr_pct": 5.31,
+     "ema20": 153.11,
+     "ema50": 150.44,
+     "ema200": 140.53,
+     "vwap20": 152.37,
+     "rsi": 63.0,
+     "rel_volume": 1.96,
+     "macd_hist_pos": true,
+     "weekly_up": true,
+     "avg_volume_20": 15168787,
+     "last_bar": "2026-12-17",
+     "spark": [
+      150.41,
+      158.53,
+      154.32,
+      148.65,
+      146.58,
+      146.58,
+      147.18,
+      149.25,
+      149.8,
+      153.88,
+      150.29,
+      154.33,
+      152.9,
+      147.37,
+      139.82,
+      141.87,
+      145.88,
+      145.09,
+      134.1,
+      126.79,
+      126.6,
+      128.79,
+      133.89,
+      129.86,
+      129.96,
+      128.6,
+      128.5,
+      137.92,
+      147.74,
+      142.34,
+      145.16,
+      142.25,
+      144.01,
+      148.26,
+      148.3,
+      149.09,
+      151.39,
+      160.11,
+      164.44,
+      166.03,
+      164.56,
+      170.85,
+      179.22,
+      176.52,
+      172.5,
+      178.14,
+      169.52,
+      171.06,
+      173.48,
+      174.29,
+      168.81,
+      168.68,
+      168.18,
+      165.81,
+      168.22,
+      166.89,
+      157.49,
+      156.22,
+      142.57,
+      153.03,
+      143.75,
+      148.91,
+      152.06,
+      146.61,
+      149.26,
+      146.78,
+      147.09,
+      147.81,
+      141.9,
+      139.42,
+      131.97,
+      123.72,
+      134.3,
+      132.31,
+      133.4,
+      141.78,
+      136.86,
+      140.88,
+      142.56,
+      140.92,
+      141.67,
+      147.02,
+      150.85,
+      154.08,
+      146.2,
+      161.28,
+      164.23,
+      168.52,
+      168.26,
+      166.63
+     ],
+     "ret63": 0.2967,
+     "above_ema50": true,
+     "above_ema200": true,
+     "ema50_rising": true,
+     "dist_high_pct": 7.9,
+     "note_qqe": "QQE не реализован (нет утверждённой формулы)"
+    },
+    "acc": {
+     "score": 36,
+     "flat": false,
+     "vol_ratio": 1.32,
+     "low_touches": 1,
+     "range_pct": 37.6,
+     "distribution": false
+    },
+    "gaps": [
+     {
+      "date": "2026-12-07",
+      "pct": 5.17,
+      "direction": "up",
+      "kind": "common",
+      "filled": false
+     }
+    ],
+    "false_breakout": null,
+    "levels": [
+     {
+      "price": 127.32,
+      "touches": 2,
+      "mirror": true
+     },
+     {
+      "price": 130.38,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 135.2,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 138.2,
+      "touches": 2,
+      "mirror": true
+     },
+     {
+      "price": 155.82,
+      "touches": 2,
+      "mirror": true
+     }
+    ],
+    "setup": {
+     "type": "level_retest",
+     "level": 155.82,
+     "touches": 2,
+     "mirror": true,
+     "entry": 166.63,
+     "entry_zone": [
+      155.82,
+      160.24
+     ],
+     "sl": 146.98,
+     "sl_atr": 2.22,
+     "tps": [
+      205.93,
+      225.58,
+      245.24
+     ],
+     "tp_source": "levels+ATR-проекция",
+     "rr_tp1": 2.0,
+     "rr_tp2": 3.0,
+     "hold": "2–8 недель (swing)"
+    },
+    "tech_score": 93,
+    "volume_confirm": true,
+    "price_above_vwap_ema50": true,
+    "ema50_rising": true
+   },
+   "fundamentals": {
+    "score": 100,
+    "available": 11,
+    "passed": 11,
+    "rows": [
+     {
+      "check": "Revenue growth YoY > 0",
+      "value": 0.316,
+      "ok": true
+     },
+     {
+      "check": "Earnings growth YoY > 0 (прокси EPS/NetIncome)",
+      "value": 0.795,
+      "ok": true
+     },
+     {
+      "check": "P/E > 5",
+      "value": 102.227,
+      "ok": true
+     },
+     {
+      "check": "P/B > 1",
+      "value": 16.8126,
+      "ok": true
+     },
+     {
+      "check": "ROE > 10%",
+      "value": 0.1683,
+      "ok": true
+     },
+     {
+      "check": "ROA > 5%",
+      "value": 0.1077,
+      "ok": true
+     },
+     {
+      "check": "Debt/Equity < 1.0",
+      "value": 0.0148,
+      "ok": true
+     },
+     {
+      "check": "Current Ratio > 1.5",
+      "value": 4.86,
+      "ok": true
+     },
+     {
+      "check": "Quick Ratio > 1.0",
+      "value": 3.258,
+      "ok": true
+     },
+     {
+      "check": "Free Cash Flow > 0",
+      "value": 1640999936.0,
+      "ok": true
+     },
+     {
+      "check": "Avg volume > min",
+      "value": 10707336.0,
+      "ok": true
+     }
+    ],
+    "gate_ok": true,
+    "note": "ROI в бесплатных данных недоступен (N/A). Growth — квартальный YoY по Yahoo."
+   },
+   "halal": {
+    "status": "NEEDS_REVIEW",
+    "calc": {
+     "industry": "software - application technology",
+     "debt_to_mcap": 0.001,
+     "cash_to_mcap": 0.022,
+     "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
+    },
+    "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
+   },
+   "news": [
+    {
+     "ticker": "SHOP",
+     "title": "Pocket Surpasses $200M in Annualized Revenue Run Rate, Doubling in Just Four Months",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/technology/ai/articles/pocket-surpasses-200m-annualized-revenue-170000920.html?.tsrc=rss"
+     ],
+     "published": "2026-12-17T17:00:00+00:00",
+     "latency_min": 477.7,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "SHOP",
+     "title": "“The First Black Friday in the Agentic Era”: Shopify Just Gained 14% in a Month. Take Profits, or Buy More?",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "tikr.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.tikr.com/blog/the-first-black-friday-in-the-agentic-era-shopify-just-gained-14-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261217-2vxcf63r&.tsrc=rss"
+     ],
+     "published": "2026-12-17T11:19:51+00:00",
+     "latency_min": 817.9,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "SHOP",
+     "title": "Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/markets/stocks/articles/shopifys-shop-pay-gains-momentum-160800890.html?.tsrc=rss"
+     ],
+     "published": "2026-12-16T16:08:00+00:00",
+     "latency_min": 1969.7,
+     "sentiment": "bullish",
+     "high_impact": false
+    },
+    {
+     "ticker": "SHOP",
+     "title": "GameStop vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "fool.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.fool.com/coverage/better-buy/2026/12/15/gamestop-vs-shopify-which-retail-stock-is-a-better-buy-for-2027/?.tsrc=rss"
+     ],
+     "published": "2026-12-15T21:24:01+00:00",
+     "latency_min": 3093.7,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "SHOP",
+     "title": "Why Shopify Stock Popped on Tuesday",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "fool.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.fool.com/investing/2026/12/15/why-shopify-stock-popped-on-tuesday/?.tsrc=rss"
+     ],
+     "published": "2026-12-15T18:16:47+00:00",
+     "latency_min": 3280.9,
+     "sentiment": "neutral",
+     "high_impact": false
+    }
+   ],
+   "earnings_date": "2027-02-10",
+   "gates_failed": [
+    "халяль: NEEDS_REVIEW",
+    "стоп шире 2.0 ATR",
+    "капитал не позволяет открыть позицию с заданным риском"
+   ],
+   "reasons": [
+    "ретест уровня 155.82 (2 касаний, зеркальный)",
+    "weekly тренд вверх",
+    "объём пробоя подтверждён"
+   ],
+   "risk": {
+    "shares": 0,
+    "notional_usd": 0.0,
+    "notional_kzt": 0,
+    "risk_usd": 0.0,
+    "risk_kzt": 0,
+    "slippage_usd": 0.0,
+    "fees": {
+     "freedom_broker": "тариф не задан в config",
+     "paydax": "тариф не задан в config"
+    },
+    "fx": 462.80999755859375,
+    "limited_by": "риск"
+   },
+   "status": "WAIT",
+   "only_halal_blocks": false,
+   "six": {
+    "signal": 80,
+    "halal": 56,
+    "momentum": 100,
+    "entry": 60,
+    "catalyst": 50,
+    "risk": 77,
+    "rank": 74.7
+   },
+   "insider_buys_90d": 67
+  },
+  {
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals, Inc.",
+   "generated_at": "2026-12-18T00:57:41.949189+00:00",
+   "composite": 79.2,
+   "scores": {
+    "technical": 94,
+    "fundamental": 91,
+    "news": 50,
+    "accumulation": 44
+   },
+   "technical": {
+    "ok": true,
+    "ind": {
+     "price": 1023.72,
+     "atr": 27.479,
+     "atr_pct": 2.68,
+     "ema20": 1001.47,
+     "ema50": 936.08,
+     "ema200": 803.2,
+     "vwap20": 1001.61,
+     "rsi": 60.8,
+     "rel_volume": 0.93,
      "macd_hist_pos": false,
      "weekly_up": true,
-     "avg_volume_20": 856890,
-     "last_bar": "2026-12-15",
+     "avg_volume_20": 856150,
+     "last_bar": "2026-12-17",
      "spark": [
-      806.29,
-      795.26,
       796.25,
       804.21,
       801.73,
@@ -117,21 +522,23 @@
       1035.6,
       1041.1,
       1034.47,
-      1010.46
+      1010.46,
+      1022.52,
+      1023.72
      ],
-     "ret63": 0.3058,
+     "ret63": 0.3057,
      "above_ema50": true,
      "above_ema200": true,
      "ema50_rising": true,
-     "dist_high_pct": 5.4,
+     "dist_high_pct": 4.1,
      "note_qqe": "QQE не реализован (нет утверждённой формулы)"
     },
     "acc": {
-     "score": 36,
+     "score": 44,
      "flat": false,
-     "vol_ratio": 1.32,
+     "vol_ratio": 1.49,
      "low_touches": 1,
-     "range_pct": 39.3,
+     "range_pct": 39.0,
      "distribution": false
     },
     "gaps": [],
@@ -140,11 +547,6 @@
      {
       "price": 772.46,
       "touches": 5,
-      "mirror": true
-     },
-     {
-      "price": 790.38,
-      "touches": 2,
       "mirror": true
      },
      {
@@ -168,24 +570,24 @@
      "level": 985.64,
      "touches": 2,
      "mirror": true,
-     "entry": 1010.46,
+     "entry": 1023.72,
      "entry_zone": [
       985.64,
-      999.51
+      999.38
      ],
-     "sl": 957.88,
-     "sl_atr": 1.89,
+     "sl": 958.16,
+     "sl_atr": 2.39,
      "tps": [
-      1115.61,
-      1168.19,
-      1220.76
+      1154.85,
+      1220.41,
+      1285.97
      ],
      "tp_source": "levels+ATR-проекция",
      "rr_tp1": 2.0,
      "rr_tp2": 3.0,
      "hold": "2–8 недель (swing)"
     },
-    "tech_score": 93,
+    "tech_score": 94,
     "volume_confirm": true,
     "price_above_vwap_ema50": true,
     "ema50_rising": true
@@ -207,12 +609,12 @@
      },
      {
       "check": "P/E > 5",
-      "value": 22.0656,
+      "value": 22.6286,
       "ok": true
      },
      {
       "check": "P/B > 1",
-      "value": 3.0621,
+      "value": 3.0657,
       "ok": true
      },
      {
@@ -247,7 +649,7 @@
      },
      {
       "check": "Avg volume > min",
-      "value": 879103.0,
+      "value": 881182.0,
       "ok": false
      }
     ],
@@ -267,106 +669,105 @@
    "news": [
     {
      "ticker": "REGN",
-     "title": "Regeneron Pharmaceuticals Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+     "title": "Regeneron to Report Fourth Quarter and Full Year 2026 Financial and Operating Results and Host Conference Call and Webcast on January 29, 2027",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "marketwatch.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQ2FvTkttUV92RzVEM3YyVzEwVnB2TUlMcTFaYkxVTm1CbGpmUEJFSDNBSFBoVHMyVjVXcXZEQzdBa2NqZGowbUE0Q3VPUm9obGJ3Mi13R2pBWlRXNWc4czMxQW12QVp1Q2hQZnhtTmh1bTJMMExMTldrbW1MaDQ1U2plNHJHbkQ5R2J6RV9MYlBZay1aa216cm9LRmJaZnJ3RmhETVg2YjlGV0ViMDhIdUd5V2ZxamNzWmN6QlVhaVgyQ21GeUtvSFdQdmJqYW8yVjFWd1VtSE1NZHloaW1DM3VOamY5WkRfMW8wT0ZOQ2dUb09NdkV3?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/regeneron-report-fourth-quarter-full-211000334.html?.tsrc=rss"
      ],
-     "published": "2026-12-15T21:39:00+00:00",
-     "latency_min": 1695.0,
+     "published": "2026-12-17T21:10:00+00:00",
+     "latency_min": 227.5,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "REGN",
-     "title": "Regeneron: The Rally Is Earned, But The Street Is Still Behind (NASDAQ:REGN) - Seeking Alpha",
+     "title": "Regeneron Announces Presentation at the 45th Annual J.P. Morgan Healthcare Conference",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "seekingalpha.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkNzOWF3ODRGNUZUTlJrN29kNVB4LUNGNU10bXZncDZRalZhN0NMMVlMSXFDNXJnd2VsR3dNSWhWaHN1QllRX0FJdXI5XzlwN0lrUzVFNmZkc0Nsd1B2Z1hxWmo0bGduUzdOazI0NjFicGtHODRldXFqaEFIMHdRTnR1TjhDS2xGQndRSDBQeXlVTUd3c2pBb2tKMEhCQWRkOEo0?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/regeneron-announces-presentation-45th-annual-210500254.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T21:24:29+00:00",
-     "latency_min": 269.5,
+     "published": "2026-12-17T21:05:00+00:00",
+     "latency_min": 232.5,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "REGN",
-     "title": "REGN Dec 2026 1030.000 put (REGN261224P01030000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "title": "Regeneron could benefit as multiple myeloma treatment shifts towards tolerability, UBS says",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "ca.finance.yahoo.com"
+      "proactiveinvestors.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nTjhuTE11UmUwLXRhZWVZbXlYUVdDQkY2SkFFRzV0SHVPQm11bkJ0aVNWNm5VaGF2V1FaOGs0Y0NZNFdmRnNJQ3NkMTlIUHFOcmpZWGZicFIxTDRscVd3UEdCSEdyQQ?oc=5",
-      "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uTXFvc3F1bnpLWGlSbWplSkZlbU1XcC10T2Rfa1hDTVJybEdKSDBRQncwZTZHNzExaXZGTTZ6UWk3cEI2N05MYW0tOF9xNEI1aEpER1pKQTRJaUt1OVNUMXdvUU1WZw?oc=5"
+      "https://www.proactiveinvestors.com/companies/news/1103699/regeneron-could-benefit-as-multiple-myeloma-treatment-shifts-towards-tolerability-ubs-says-1103699.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T11:24:30+00:00",
-     "latency_min": 869.5,
+     "published": "2026-12-16T19:00:00+00:00",
+     "latency_min": 1797.5,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "REGN",
-     "title": "WTRG,REGN | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+     "title": "Regeneron's Multiple Myeloma Treatments Could Gain Ground on Potential Safety Benefits, UBS Says",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "ca.finance.yahoo.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuUVB0Ny1ZbUZscjRhX2dxZGRnSUthb0dUS1FjVjNOcGtCRVVOYTZDU3BpeElfUjlma21VWXlKTlBfTGljSzkyU3Z2b3M4NXMtbjRSZHFYLTFHZw?oc=5",
-      "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EUkRzRzF2TDEzR1BMb1k5VWQ5WGtUalBTTU1xNk0yMXdTOThqekVfclVHNEg3Nnd3ZUZ5V2RLWG0xZTZCQUk0LUZXd0FoUF9FYVdIQ1YwTVdaQXl4Mm92OTEyR0RqNG1xTkphNmdkMEU?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/regeneron-apos-multiple-myeloma-treatments-175654208.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T00:27:34+00:00",
-     "latency_min": 1526.4,
+     "published": "2026-12-16T17:56:54+00:00",
+     "latency_min": 1860.6,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "REGN",
-     "title": "Regeneron Pharmaceuticals Inc. stock outperforms competitors despite losses on the day - MarketWatch",
+     "title": "Which 3 ETFs Give You Regeneron While Softening Single Stock Risk?",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "marketwatch.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObDhzcXk4SXpBX2RzX1FycHRCRXVqMlJkNThrWTJKaGdHMTVnbXBDMFZnS0hJazBrQ1ctV3daOTRueWtjaUxFeGoySWxqMHlIb1BsYmJMX0dyN1JQc2N2Ui1oak9fTTVrTW9aV20wb2hCMlpHb3daM1ZnNk92N0xZU1hmbzRRYi0wckxhTW1KbnlrVU5lQUg0MVo1dV91dElSQzBDdjFUUGlKUl9ZeXpwLThmcDE3Zkh4UW9pSmphTGEtRmtYLVRMX1lTZ3hRekw4YWpCS0R5NTFCSVFHdlBURXVjaC1rNnpuSzJiR0dqMDl1NGNyc2c?oc=5"
+      "https://finance.yahoo.com/markets/stocks/articles/3-etfs-regeneron-while-softening-140847544.html?.tsrc=rss"
      ],
-     "published": "2026-12-10T21:38:00+00:00",
-     "latency_min": 8896.0,
+     "published": "2026-12-15T14:08:47+00:00",
+     "latency_min": 3528.7,
      "sentiment": "neutral",
      "high_impact": false
     }
    ],
-   "earnings_date": "2027-01-28",
+   "earnings_date": "2027-01-29",
    "gates_failed": [
     "халяль: NEEDS_REVIEW",
     "недостаточная ликвидность",
+    "стоп шире 2.0 ATR",
     "капитал не позволяет открыть позицию с заданным риском"
    ],
    "reasons": [
@@ -385,732 +786,270 @@
      "freedom_broker": "тариф не задан в config",
      "paydax": "тариф не задан в config"
     },
-    "fx": 467.4599914550781,
+    "fx": 462.80999755859375,
     "limited_by": "риск"
    },
    "status": "WAIT",
    "only_halal_blocks": false,
    "six": {
-    "signal": 78,
+    "signal": 79,
     "halal": 43,
-    "momentum": 95,
-    "entry": 80,
+    "momentum": 96,
+    "entry": 60,
     "catalyst": 30,
-    "risk": 86,
-    "rank": 77.0
+    "risk": 71,
+    "rank": 71.1
    },
    "insider_buys_90d": 0
   },
   {
-   "ticker": "ANET",
-   "name": "Arista Networks, Inc.",
-   "generated_at": "2026-12-17T01:54:02.017955+00:00",
-   "composite": 69.2,
+   "ticker": "NET",
+   "name": "Cloudflare, Inc.",
+   "generated_at": "2026-12-18T00:58:22.865585+00:00",
+   "composite": 68.7,
    "scores": {
-    "technical": 65,
-    "fundamental": 100,
+    "technical": 92,
+    "fundamental": 67,
     "news": 50,
-    "accumulation": 50
+    "accumulation": 20
    },
    "technical": {
     "ok": true,
     "ind": {
-     "price": 190.48,
-     "atr": 11.427,
-     "atr_pct": 6.0,
-     "ema20": 188.63,
-     "ema50": 187.89,
-     "ema200": 174.27,
-     "vwap20": 186.44,
-     "rsi": 51.6,
-     "rel_volume": 1.15,
+     "price": 366.05,
+     "atr": 25.72,
+     "atr_pct": 7.03,
+     "ema20": 333.19,
+     "ema50": 320.91,
+     "ema200": 279.11,
+     "vwap20": 335.28,
+     "rsi": 59.2,
+     "rel_volume": 0.76,
      "macd_hist_pos": true,
      "weekly_up": true,
-     "avg_volume_20": 7718860,
-     "last_bar": "2026-12-15",
+     "avg_volume_20": 6056711,
+     "last_bar": "2026-12-17",
      "spark": [
-      191.52,
-      197.85,
-      210.5,
-      203.62,
-      198.82,
-      201.8,
-      193.18,
-      186.45,
-      183.75,
-      188.65,
-      188.15,
-      190.94,
-      202.25,
-      201.09,
-      195.38,
-      195.69,
-      189.26,
-      186.1,
-      191.44,
-      193.78,
-      194.96,
-      192.93,
-      188.99,
-      199.59,
-      187.81,
-      192.84,
-      197.54,
-      199.53,
-      199.39,
-      205.42,
-      205.19,
-      203.47,
-      205.7,
-      206.55,
-      204.92,
-      202.86,
-      203.59,
-      204.49,
-      207.35,
-      206.9,
-      215.36,
-      215.83,
-      210.97,
-      216.74,
-      210.88,
-      204.52,
-      195.42,
-      185.58,
-      176.98,
-      182.95,
-      181.19,
-      184.33,
-      171.07,
-      172.37,
-      177.24,
-      187.0,
-      186.72,
-      184.22,
-      168.86,
-      164.14,
-      169.91,
-      178.48,
-      159.16,
-      170.8,
-      186.17,
-      185.02,
-      196.68,
-      206.63,
-      197.29,
-      187.02,
-      186.42,
-      193.94,
-      189.59,
-      167.62,
-      178.31,
-      168.56,
-      163.99,
-      174.73,
-      182.13,
-      195.71,
-      198.88,
-      201.15,
-      196.05,
-      191.2,
-      193.62,
-      195.0,
-      188.07,
-      189.56,
-      189.23,
-      190.48
+      311.45,
+      330.83,
+      315.78,
+      307.01,
+      301.36,
+      291.88,
+      278.91,
+      293.14,
+      280.35,
+      277.58,
+      284.89,
+      308.23,
+      299.84,
+      305.11,
+      285.51,
+      272.74,
+      284.51,
+      278.92,
+      284.3,
+      314.18,
+      311.17,
+      306.53,
+      330.36,
+      327.23,
+      324.65,
+      333.94,
+      323.6,
+      351.67,
+      353.0,
+      352.33,
+      358.82,
+      349.02,
+      353.99,
+      352.26,
+      347.28,
+      351.0,
+      349.07,
+      359.49,
+      355.01,
+      342.97,
+      341.89,
+      360.93,
+      350.87,
+      347.7,
+      324.33,
+      316.32,
+      296.3,
+      297.58,
+      291.69,
+      307.22,
+      303.61,
+      325.73,
+      331.86,
+      327.8,
+      318.72,
+      310.3,
+      280.7,
+      265.17,
+      273.62,
+      266.58,
+      244.51,
+      268.75,
+      293.75,
+      305.8,
+      315.0,
+      318.5,
+      305.81,
+      293.59,
+      284.8,
+      300.91,
+      303.68,
+      274.96,
+      291.13,
+      287.29,
+      283.3,
+      296.79,
+      331.75,
+      332.5,
+      329.98,
+      373.65,
+      384.01,
+      362.3,
+      376.0,
+      349.6,
+      330.87,
+      309.43,
+      311.54,
+      343.54,
+      348.51,
+      366.05
      ],
-     "ret63": -0.0357,
+     "ret63": 0.1312,
      "above_ema50": true,
      "above_ema200": true,
      "ema50_rising": true,
-     "dist_high_pct": 12.4,
+     "dist_high_pct": 5.9,
      "note_qqe": "QQE не реализован (нет утверждённой формулы)"
     },
     "acc": {
-     "score": 50,
+     "score": 20,
      "flat": false,
-     "vol_ratio": 1.11,
-     "low_touches": 2,
-     "range_pct": 33.1,
+     "vol_ratio": 0.99,
+     "low_touches": 1,
+     "range_pct": 48.4,
      "distribution": false
     },
     "gaps": [
-     {
-      "date": "2026-12-04",
-      "pct": -3.53,
-      "direction": "down",
-      "kind": "common",
-      "filled": true
-     },
-     {
-      "date": "2026-12-07",
-      "pct": -4.41,
-      "direction": "down",
-      "kind": "common",
-      "filled": true
-     }
-    ],
-    "false_breakout": {
-     "kind": "wick",
-     "bias": "bearish"
-    },
-    "levels": [
-     {
-      "price": 155.81,
-      "touches": 4,
-      "mirror": true
-     },
-     {
-      "price": 178.09,
-      "touches": 6,
-      "mirror": true
-     },
-     {
-      "price": 182.05,
-      "touches": 2,
-      "mirror": true
-     },
-     {
-      "price": 190.46,
-      "touches": 2,
-      "mirror": true
-     },
-     {
-      "price": 205.4,
-      "touches": 2,
-      "mirror": true
-     },
-     {
-      "price": 213.01,
-      "touches": 3,
-      "mirror": true
-     }
-    ],
-    "setup": {
-     "type": "level_retest",
-     "level": 190.46,
-     "touches": 2,
-     "mirror": true,
-     "entry": 190.48,
-     "entry_zone": [
-      190.46,
-      196.18
-     ],
-     "sl": 179.04,
-     "sl_atr": 1.0,
-     "tps": [
-      205.4,
-      213.01,
-      236.25
-     ],
-     "tp_source": "levels+ATR-проекция",
-     "rr_tp1": 1.3,
-     "rr_tp2": 1.97,
-     "hold": "2–8 недель (swing)"
-    },
-    "tech_score": 65,
-    "volume_confirm": false,
-    "price_above_vwap_ema50": true,
-    "ema50_rising": true
-   },
-   "fundamentals": {
-    "score": 100,
-    "available": 10,
-    "passed": 10,
-    "rows": [
-     {
-      "check": "Revenue growth YoY > 0",
-      "value": 0.585,
-      "ok": true
-     },
-     {
-      "check": "Earnings growth YoY > 0 (прокси EPS/NetIncome)",
-      "value": 0.821,
-      "ok": true
-     },
-     {
-      "check": "P/E > 5",
-      "value": 54.7212,
-      "ok": true
-     },
-     {
-      "check": "P/B > 1",
-      "value": 15.6791,
-      "ok": true
-     },
-     {
-      "check": "ROE > 10%",
-      "value": 0.3352,
-      "ok": true
-     },
-     {
-      "check": "ROA > 5%",
-      "value": 0.1504,
-      "ok": true
-     },
-     {
-      "check": "Debt/Equity < 1.0",
-      "value": "N/A",
-      "ok": null
-     },
-     {
-      "check": "Current Ratio > 1.5",
-      "value": 3.293,
-      "ok": true
-     },
-     {
-      "check": "Quick Ratio > 1.0",
-      "value": 2.482,
-      "ok": true
-     },
-     {
-      "check": "Free Cash Flow > 0",
-      "value": 3001337600.0,
-      "ok": true
-     },
-     {
-      "check": "Avg volume > min",
-      "value": 7217255.0,
-      "ok": true
-     }
-    ],
-    "gate_ok": true,
-    "note": "ROI в бесплатных данных недоступен (N/A). Growth — квартальный YoY по Yahoo."
-   },
-   "halal": {
-    "status": "NEEDS_REVIEW",
-    "calc": {
-     "industry": "computer hardware technology",
-     "debt_to_mcap": 0.0,
-     "cash_to_mcap": 0.056,
-     "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
-    },
-    "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
-   },
-   "news": [
-    {
-     "ticker": "ANET",
-     "title": "Arista Networks Inc. stock outperforms competitors on strong trading day - MarketWatch",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "marketwatch.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMiywFBVV95cUxORHJ3cEFOZlZ1aks3RExJMnExYXBJQTZaUGdJNUlUcWROcG9LMW91QlNPRmlyQ0RIWENjVmdNbmlZb20zX1RTZlJxdDRINnlWX0hNcUp0SHJpUDRPMUpjd0NJRWlXNWhibV8teHZ4Ynczd0F4X1FkdmZScEhRM1k3dHUyb2hSSnZxZk9pWlZGYkM3ZG1NZExpOWRfTTl4MDZlOUdKZHNXX0YyaGluWl9RZHU0SkNCWVJ5d3hoVFlMbm4xQU9zcnBrZHJEZw?oc=5",
-      "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZDNpNW8xZnI0aC1fZmt0bExhMlJiOS1lcGw1VUFPUU1kTkE5a1gxcGxPbkRnYWRNWXJTM2NsSl9KX28wWTRIU3ZLLWxtY0FrTUtSZDlFWEJrU04xdmZoSXVYcFNKLVQ3OGYzalVYUDRPckZENGotby0zcTZKTGszWGJqcHR6QmUxNXAzc2NjS2h0RGVaOUM2MmhsZ2RqMFpIc1dvN1Z4bXp6SjBuUk9LampVTFMxdjRnLTFIbm5ZTWwzN3RyX2JLbnlkNA?oc=5"
-     ],
-     "published": "2026-12-16T21:30:00+00:00",
-     "latency_min": 264.0,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "ANET",
-     "title": "Arista Networks (ANET) Stock May Be Above Fair Value Following AI Demand News - Yahoo Finance",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "finance.yahoo.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPekN4TFhVRERJLWhhQU9lQWY5TW40T3JvN1dhRDYtZnlaOG1KNDBMMEszTEVqLWZablAzLXo0YjFsRTB3MTd6UzV2UEczMmVHYl90NERfTDRvMUQxOEs5NFlrbDZicGdLTUFaVjE2d0I4R1BPYUItRFA0bXpVTTJjNTJ0Z2dZd3Z3QTdEaHdlenlNNk1DanhfeERnMA?oc=5",
-      "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-stock-may-130952040.html?.tsrc=rss"
-     ],
-     "published": "2026-12-16T13:09:52+00:00",
-     "latency_min": 764.1,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "ANET",
-     "title": "Arista Networks climbs 7% alongside broader tech-sector strength (ANET) - Seeking Alpha",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "seekingalpha.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlp5MWhsM3dld00wWEpMZWNiQ1pqekFzN2h1R2lJS2x3Z2xBQjd3ZXpzXzdvbENhOFJlRGZOZlJmTzN6bFFEcFFyQ1BqWUZkb19uX3ZLLXVFMVB1SzFqYzVIY2s1b0dqazJ3RUhzdkNlVnNnQzAtb1FkQkxrc1I4ekNMbjloSmNuRXdYR1VHNEpwaWcwNjhIU3VpVzZRZmRSUGdTX1pRZTJXdUVoQkE?oc=5"
-     ],
-     "published": "2026-12-16T19:08:32+00:00",
-     "latency_min": 405.5,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "ANET",
-     "title": "Arista Networks (ANET) Stock Price and Data - Business Insider",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "businessinsider.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ETmJiUFQwWnQ1Qk5CWVoxTXJuMW50Z1ZOU1lkQzA3ZEFxckhybkdmd0N3VzJGWmJqcW5ULWxfSDVQelF1Rm9fcFg3bUVjcm1sMGNhNUkzQmNFcTNaTEM3VEJ2Q0pmTEV1?oc=5"
-     ],
-     "published": "2026-12-13T22:56:45+00:00",
-     "latency_min": 4497.3,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "ANET",
-     "title": "Arista Networks (ANET) Stock Jumps 7% as Tech Rally Lifts Networking Peers - GuruFocus",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "gurufocus.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVFFNclFXRVBTTTlSNk9TZmxaTUpRaEEydWkwMDBNVEZPeWZicWVyaDk1VmhLbE5WOVRxOTZsaUVlVVFSUEQ3NHBZUkZFZkN1c3JzNlZSOEY2aHRxbFpFMndTTFczUE5PY0VubDFPMm1NVTlVVTdlcFFYSnExUWduY2hIOTVDNXRRelBYQWFyUU41U0tpX0Y2UVJ5VlJiVEltQXJ2TmxTUnFPVGVyem1V?oc=5"
-     ],
-     "published": "2026-12-16T20:05:09+00:00",
-     "latency_min": 348.9,
-     "sentiment": "neutral",
-     "high_impact": false
-    }
-   ],
-   "earnings_date": "2027-02-09",
-   "gates_failed": [
-    "халяль: NEEDS_REVIEW",
-    "RR до TP1 = 1.3 < 2.0",
-    "капитал не позволяет открыть позицию с заданным риском"
-   ],
-   "reasons": [
-    "ретест уровня 190.46 (2 касаний, зеркальный)",
-    "weekly тренд вверх",
-    "объём пробоя не подтверждён"
-   ],
-   "risk": {
-    "shares": 0,
-    "notional_usd": 0.0,
-    "notional_kzt": 0,
-    "risk_usd": 0.0,
-    "risk_kzt": 0,
-    "slippage_usd": 0.0,
-    "fees": {
-     "freedom_broker": "тариф не задан в config",
-     "paydax": "тариф не задан в config"
-    },
-    "fx": 467.4599914550781,
-    "limited_by": "риск"
-   },
-   "status": "WAIT",
-   "only_halal_blocks": false,
-   "six": {
-    "signal": 69,
-    "halal": 49,
-    "momentum": 84,
-    "entry": 70,
-    "catalyst": 30,
-    "risk": 94,
-    "rank": 70.1
-   },
-   "insider_buys_90d": 0
-  },
-  {
-   "ticker": "SNPS",
-   "name": "Synopsys, Inc.",
-   "generated_at": "2026-12-17T01:54:03.236959+00:00",
-   "composite": 54.0,
-   "scores": {
-    "technical": 51,
-    "fundamental": 55,
-    "news": 50,
-    "accumulation": 65
-   },
-   "technical": {
-    "ok": true,
-    "ind": {
-     "price": 447.22,
-     "atr": 20.761,
-     "atr_pct": 4.64,
-     "ema20": 435.23,
-     "ema50": 438.56,
-     "ema200": 444.15,
-     "vwap20": 429.69,
-     "rsi": 53.2,
-     "rel_volume": 1.14,
-     "macd_hist_pos": true,
-     "weekly_up": false,
-     "avg_volume_20": 2075375,
-     "last_bar": "2026-12-15",
-     "spark": [
-      411.68,
-      410.91,
-      412.32,
-      411.75,
-      421.5,
-      413.22,
-      404.41,
-      401.24,
-      397.92,
-      397.87,
-      394.51,
-      408.79,
-      410.0,
-      464.89,
-      442.61,
-      439.59,
-      414.82,
-      415.97,
-      416.31,
-      393.84,
-      392.03,
-      393.22,
-      397.17,
-      397.38,
-      381.43,
-      367.7,
-      378.47,
-      381.17,
-      384.97,
-      401.85,
-      409.24,
-      413.06,
-      424.91,
-      425.76,
-      417.61,
-      415.09,
-      434.94,
-      490.54,
-      489.9,
-      488.47,
-      505.17,
-      502.67,
-      497.75,
-      509.99,
-      502.51,
-      494.51,
-      479.93,
-      468.11,
-      454.63,
-      454.58,
-      447.62,
-      451.19,
-      422.48,
-      430.14,
-      454.33,
-      474.42,
-      481.89,
-      490.19,
-      467.61,
-      466.08,
-      462.88,
-      462.95,
-      440.31,
-      450.46,
-      466.97,
-      459.95,
-      462.12,
-      462.69,
-      455.2,
-      441.33,
-      435.51,
-      434.01,
-      430.91,
-      396.17,
-      426.99,
-      414.82,
-      405.09,
-      420.07,
-      427.39,
-      435.92,
-      427.35,
-      425.95,
-      406.45,
-      399.9,
-      419.81,
-      457.33,
-      442.37,
-      435.0,
-      453.55,
-      447.22
-     ],
-     "ret63": 0.1817,
-     "above_ema50": true,
-     "above_ema200": true,
-     "ema50_rising": false,
-     "dist_high_pct": 17.1,
-     "note_qqe": "QQE не реализован (нет утверждённой формулы)"
-    },
-    "acc": {
-     "score": 65,
-     "flat": true,
-     "vol_ratio": 0.82,
-     "low_touches": 2,
-     "range_pct": 27.5,
-     "distribution": false
-    },
-    "gaps": [
-     {
-      "date": "2026-12-04",
-      "pct": -3.09,
-      "direction": "down",
-      "kind": "runaway",
-      "filled": true
-     },
      {
       "date": "2026-12-09",
-      "pct": 7.43,
+      "pct": -4.49,
+      "direction": "down",
+      "kind": "common",
+      "filled": false
+     },
+     {
+      "date": "2026-12-15",
+      "pct": 6.02,
       "direction": "up",
       "kind": "common",
       "filled": false
      }
     ],
-    "false_breakout": {
-     "kind": "combo",
-     "bias": "bearish"
-    },
+    "false_breakout": null,
     "levels": [
      {
-      "price": 364.27,
-      "touches": 2,
-      "mirror": false
-     },
-     {
-      "price": 389.18,
-      "touches": 4,
-      "mirror": true
-     },
-     {
-      "price": 408.17,
-      "touches": 4,
-      "mirror": true
-     },
-     {
-      "price": 440.04,
-      "touches": 4,
-      "mirror": true
-     },
-     {
-      "price": 451.93,
-      "touches": 3,
-      "mirror": true
-     },
-     {
-      "price": 467.03,
+      "price": 334.61,
       "touches": 2,
       "mirror": true
      },
      {
-      "price": 492.0,
+      "price": 368.89,
       "touches": 2,
       "mirror": true
-     },
-     {
-      "price": 516.1,
-      "touches": 2,
-      "mirror": true
-     },
-     {
-      "price": 537.34,
-      "touches": 2,
-      "mirror": false
      }
     ],
     "setup": {
      "type": "level_retest",
-     "level": 440.04,
-     "touches": 4,
+     "level": 334.61,
+     "touches": 2,
      "mirror": true,
-     "entry": 447.22,
+     "entry": 366.05,
      "entry_zone": [
-      440.04,
-      450.42
+      334.61,
+      347.47
      ],
-     "sl": 419.28,
-     "sl_atr": 1.35,
+     "sl": 308.89,
+     "sl_atr": 2.22,
      "tps": [
-      451.93,
-      467.03,
-      492.0
+      480.37,
+      537.53,
+      594.69
      ],
-     "tp_source": "levels",
-     "rr_tp1": 0.17,
-     "rr_tp2": 0.71,
+     "tp_source": "levels+ATR-проекция",
+     "rr_tp1": 2.0,
+     "rr_tp2": 3.0,
      "hold": "2–8 недель (swing)"
     },
-    "tech_score": 51,
+    "tech_score": 92,
     "volume_confirm": true,
     "price_above_vwap_ema50": true,
-    "ema50_rising": false
+    "ema50_rising": true
    },
    "fundamentals": {
-    "score": 55,
-    "available": 11,
+    "score": 67,
+    "available": 9,
     "passed": 6,
     "rows": [
      {
       "check": "Revenue growth YoY > 0",
-      "value": 0.159,
+      "value": 0.392,
       "ok": true
      },
      {
       "check": "Earnings growth YoY > 0 (прокси EPS/NetIncome)",
-      "value": -0.65,
-      "ok": false
+      "value": "N/A",
+      "ok": null
      },
      {
       "check": "P/E > 5",
-      "value": 111.3876,
-      "ok": true
+      "value": "N/A",
+      "ok": null
      },
      {
       "check": "P/B > 1",
-      "value": 2.8078,
+      "value": 89.5207,
       "ok": true
      },
      {
       "check": "ROE > 10%",
-      "value": 0.0268,
+      "value": -0.17,
       "ok": false
      },
      {
       "check": "ROA > 5%",
-      "value": 0.0183,
+      "value": -0.02,
       "ok": false
      },
      {
       "check": "Debt/Equity < 1.0",
-      "value": 0.3536,
-      "ok": true
+      "value": 3.2137,
+      "ok": false
      },
      {
       "check": "Current Ratio > 1.5",
-      "value": 1.283,
-      "ok": false
+      "value": 3.797,
+      "ok": true
      },
      {
       "check": "Quick Ratio > 1.0",
-      "value": 0.967,
-      "ok": false
+      "value": 3.663,
+      "ok": true
      },
      {
       "check": "Free Cash Flow > 0",
-      "value": 3470326016.0,
+      "value": 801445504.0,
       "ok": true
      },
      {
       "check": "Avg volume > min",
-      "value": 2200498.0,
+      "value": 4383242.0,
       "ok": true
      }
     ],
@@ -1121,126 +1060,119 @@
     "status": "NEEDS_REVIEW",
     "calc": {
      "industry": "software - infrastructure technology",
-     "debt_to_mcap": 0.126,
-     "cash_to_mcap": 0.042,
+     "debt_to_mcap": 0.036,
+     "cash_to_mcap": 0.039,
      "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
     },
     "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
    },
    "news": [
     {
-     "ticker": "SNPS",
-     "title": "SNPS Stock Jumps After Q4 Beat, Strong Guidance: CEO Sees AI Driving ‘Generational Opportunity’ - Stocktwits",
+     "ticker": "NET",
+     "title": "IBM, Cloudflare want new digital locks. XDC is testing 5 designs",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "stocktwits.com"
+      "thestreet.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNd2cwUjFpdXFXVjhxTE1fcmlHZVBDd3hfSUVEMVlTcXVCV3p4aHJMUlBRYWdNakM4elN1VFRaRGlmbVQ1UGx3NmZDdXhsTm1RQ3I1V1pSbmVhMlFhS3k2SlNmc3FmUGVxRmFyRWNTZXZRbnNnMng5Q1hfTXFKcjJqZkEtWUNVcGladG14ekdISkh1NVA0RUIwMWZYQWVydHNUS1BxSG9NV21La1VKYTF6ZVF6R0dhTXEzM2w0RjY5M19abzRENWVoYUFEVlRiYUJMQmg2YU5BQkhmbFBGV25zc1VUcFVlRVl6Rlk2bm1JMHNWQQ?oc=5"
+      "https://www.thestreet.com/technology/ibm-cloudflare-want-new-digital-locks-xdc-is-testing-5-designs?.tsrc=rss"
      ],
-     "published": "2026-12-16T08:21:00+00:00",
-     "latency_min": 1053.0,
-     "sentiment": "bullish",
-     "high_impact": true
-    },
-    {
-     "ticker": "SNPS",
-     "title": "SMTC vs. SNPS: Which AI Infrastructure Stock Has an Edge Right Now? - TradingView",
-     "status": "CORROBORATED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "finance.yahoo.com",
-      "tradingview.com",
-      "zacks.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHVyTXNHNDBjbFdlXzRjNm1tTVZXVmVtLVNPU3pMQmE3a0tMaWtoZDFNLWM2VC0xLTBhU3NTUlJvdm82cXRpUTJVX3VwaURnc0xDM2d5RHhmTWdMcW1oUnJSRmZwVVFiX2NrTDMyalhIQzJoc2dhbDFDTy1JdklmX3N5YWNGSUJQTnJPVmJiX2VrVE5GM2d5cFA4M3VqaWRweXJ2RG9EY216eHdyUXQzem9QdVVOVVRYc3B6UQ?oc=5",
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYVFDVDdsOWRobHlvV2JTdTlhYlFYNlkyVU1MeHgySU1rWHU2cnhfbTk3ZnR4ZU1HUUhyd3h3S3JTWmd2MlJma3BOT3l2NmE0SmpiT1hkWDVGX0d2dWNhVS1JSjZFRWZIYmdqNG5RUFlhSUFYRWlCTWtuVlAwV0tyUlJzUUdyekU5SEk1R2hSMUh3RDZHWnNPVTdzWTdfQ3EwNTRIcTBUMk8?oc=5",
-      "https://finance.yahoo.com/technology/ai/articles/smtc-vs-snps-ai-infrastructure-143600556.html?.tsrc=rss"
-     ],
-     "published": "2026-12-16T15:02:23+00:00",
-     "latency_min": 651.7,
+     "published": "2026-12-17T23:17:00+00:00",
+     "latency_min": 101.1,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
-     "ticker": "SNPS",
-     "title": "Why Synopsys (SNPS) is a Top Momentum Stock for the Long-Term - Nasdaq",
+     "ticker": "NET",
+     "title": "Five Years of Cyber Spend “Just Became the Budget for the Next Five Months.” Palo Alto Collects First",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "nasdaq.com"
+      "tikr.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0ptTDZQR1dabG1wLVpVXzl6ejdVbzMxd1VxQlZXWkdUZy1HNUo0ZVZnd1FBNnBaaWd0bUVlMi1meGd6OElueEtqa3RfMl9LVlJPQk5WV3hfbXFwWVVrRlFGNzlfMk5fUFdfN2Y5aThEMkNMdHBJVVNLMk81a09JZ09tcXg?oc=5",
-      "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclNzMms3V2luOFpRUTRQZUxCQVljdHNIQUk3NFAwMXUtbVcyOTlvcll2ZzJhVDlZeWd5eGs2dmRqb3pVTU9ZczVJUGotTG5wb3pVdmRlYjdJSFBaM2dnTk1UVFRYWU1UZ2JPU2ptNWZfdENPcHlzWUE1WkgwRTdIdkx3?oc=5"
+      "https://www.tikr.com/blog/five-years-of-cyber-spend-just-became-the-budget-for-the-next-five-months-palo-alto-collects-first?ref=yahoofinance&tlnk=yf-261217-767pgc3f&.tsrc=rss"
      ],
-     "published": "2026-12-15T13:50:00+00:00",
-     "latency_min": 2164.0,
+     "published": "2026-12-17T23:01:26+00:00",
+     "latency_min": 116.7,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
-     "ticker": "SNPS",
-     "title": "Synopsys Inc. stock outperforms competitors despite losses on the day - MarketWatch",
+     "ticker": "NET",
+     "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "marketwatch.com"
+      "fool.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFlYYzVrX0pGVmdqNWwzSjk3dUs2b01pTHRaaVhpeVZwX0dLWXByWTZxdGlneW9Nek41ZlZYR2NuTjl4WjlLNlBDQkpadG13eDVxZWl3RDFXWDNqS3pTWE5kSHJrUGhBWEFGT3ZlSU4yTXVtd0liSmpaaWx3VUNfSkJnSWt5S0F2R0IyNmRFdzBTcFZTOE9kOFpCSmxzckNCaFZvdTR4U1pfcE5PN2QzSmFHZlRTZ043WWFxNHVZVWhGM1NYeENz?oc=5",
-      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTQ0ZUU0ZUhGNklDc3VYYlFZbmNCSlNESHUxZWI4elljY2lUNVc4VlVMeWRydk5fMV9KbDF4anZuQmR4YnlRWHdVWXh1QVVmLTJKbTY3T0hmWWpzZGtMbXBJSXF0TkVlYXJEdDMxMlljdUtwT2RFSURIRmVteUg1emVmdFFqRWVfYjdvZ21nb2xDZ3dpckl5VDIzWkVNVmJHQWtLdnl5MmRsak42UXdfTW9Mb2NuVktMRWo2MElEVzhhZXA1V0NsY2lUREhtb2JHVE5kMDdJcXBwUQ?oc=5"
+      "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/?.tsrc=rss"
      ],
-     "published": "2026-12-15T21:41:00+00:00",
-     "latency_min": 1693.0,
+     "published": "2026-12-17T22:44:01+00:00",
+     "latency_min": 134.1,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
-     "ticker": "SNPS",
-     "title": "Synopsys Appoints CFO Glaser Interim Principal Accounting Officer - The Globe and Mail",
+     "ticker": "NET",
+     "title": "DDoS Protection and Mitigation Market Forecast to Grow from $6.90 Billion (2026) to $13.01 Billion by 2031, Profiling Akamai, Cloudflare, NETSCOUT & 30 Other Key Players",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "theglobeandmail.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSnlXcjFTN1QxYlpoNjg4TG1fb2MyVUZFYjdzTG5UMGx2YzZTdGNXSjdNXy1ONnJoRW1ET3hhNy0zNVBxRnlYS0k2alQyOVh6Tl94dmVsdHEzOUVBSml2cTZIT3dEazd6MmkyVFZkRF81M3pEUVFTZTBrUTdlVUxhU3RRdm94SExpVlZ1Y1pJZlBDYVBtOW5ZMUdCWHBpVlV6MkNEWTV0UzhPS0dSZnkteUUxd3FidG1kekVEdUVZOTdpdEd4VE5iV3daaHd0bHpSenNTdmZBT2NjUDhoeGI2M1dlRU9NYTg?oc=5"
+      "https://finance.yahoo.com/technology/articles/ddos-protection-mitigation-market-forecast-164500035.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T08:14:30+00:00",
-     "latency_min": 1059.5,
+     "published": "2026-12-17T16:45:00+00:00",
+     "latency_min": 493.1,
      "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "NET",
+     "title": "Nebius Stock Faces Analyst Downgrade As Data Center Delays Raise Funding Risk",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-faces-analyst-downgrade-151330095.html?.tsrc=rss"
+     ],
+     "published": "2026-12-17T15:13:30+00:00",
+     "latency_min": 584.6,
+     "sentiment": "bearish",
      "high_impact": false
     }
    ],
-   "earnings_date": "2027-02-24",
+   "earnings_date": "2027-02-09",
    "gates_failed": [
     "халяль: NEEDS_REVIEW",
     "не пройден фундаментальный чек-лист / мало данных",
-    "RR до TP1 = 0.17 < 2.0",
-    "цена не выше VWAP/EMA50 либо EMA50 не растёт",
+    "стоп шире 2.0 ATR",
     "капитал не позволяет открыть позицию с заданным риском"
    ],
    "reasons": [
-    "ретест уровня 440.04 (4 касаний, зеркальный)",
-    "weekly тренд не вверх",
+    "ретест уровня 334.61 (2 касаний, зеркальный)",
+    "weekly тренд вверх",
     "объём пробоя подтверждён"
    ],
    "risk": {
@@ -1254,29 +1186,449 @@
      "freedom_broker": "тариф не задан в config",
      "paydax": "тариф не задан в config"
     },
-    "fx": 467.4599914550781,
+    "fx": 462.80999755859375,
     "limited_by": "риск"
    },
    "status": "WAIT",
    "only_halal_blocks": false,
    "six": {
-    "signal": 54,
-    "halal": 35,
-    "momentum": 77,
-    "entry": 80,
+    "signal": 69,
+    "halal": 52,
+    "momentum": 93,
+    "entry": 60,
     "catalyst": 30,
-    "risk": 89,
-    "rank": 65.0
+    "risk": 58,
+    "rank": 65.3
+   },
+   "insider_buys_90d": 0
+  },
+  {
+   "ticker": "QCOM",
+   "name": "QUALCOMM Incorporated",
+   "generated_at": "2026-12-18T00:59:03.369017+00:00",
+   "composite": 58.9,
+   "scores": {
+    "technical": 58,
+    "fundamental": 80,
+    "news": 50,
+    "accumulation": 35
+   },
+   "technical": {
+    "ok": true,
+    "ind": {
+     "price": 168.01,
+     "atr": 8.544,
+     "atr_pct": 5.09,
+     "ema20": 160.65,
+     "ema50": 166.03,
+     "ema200": 169.22,
+     "vwap20": 161.79,
+     "rsi": 53.7,
+     "rel_volume": 1.14,
+     "macd_hist_pos": true,
+     "weekly_up": false,
+     "avg_volume_20": 12112687,
+     "last_bar": "2026-12-17",
+     "spark": [
+      161.29,
+      162.99,
+      163.98,
+      160.41,
+      158.44,
+      160.14,
+      158.99,
+      159.0,
+      156.8,
+      158.81,
+      161.93,
+      162.98,
+      162.4,
+      168.62,
+      164.79,
+      168.11,
+      167.64,
+      167.81,
+      173.13,
+      175.43,
+      175.9,
+      180.97,
+      179.16,
+      186.76,
+      183.82,
+      187.67,
+      176.74,
+      193.16,
+      197.18,
+      196.15,
+      193.19,
+      200.85,
+      186.44,
+      183.08,
+      183.02,
+      181.08,
+      183.85,
+      179.79,
+      180.03,
+      176.14,
+      175.04,
+      174.53,
+      173.47,
+      175.88,
+      171.67,
+      177.41,
+      171.16,
+      172.57,
+      174.74,
+      176.98,
+      171.88,
+      174.94,
+      178.61,
+      183.15,
+      181.96,
+      184.39,
+      163.88,
+      161.18,
+      163.52,
+      172.23,
+      155.88,
+      164.5,
+      170.52,
+      172.57,
+      175.59,
+      176.16,
+      171.52,
+      167.59,
+      165.75,
+      158.93,
+      161.12,
+      149.11,
+      164.47,
+      164.05,
+      167.73,
+      178.28,
+      169.79,
+      169.73,
+      165.68,
+      169.03,
+      161.97,
+      155.93,
+      156.7,
+      160.97,
+      151.96,
+      155.65,
+      148.35,
+      145.98,
+      157.21,
+      168.01
+     ],
+     "ret63": -0.0494,
+     "above_ema50": true,
+     "above_ema200": false,
+     "ema50_rising": false,
+     "dist_high_pct": 34.4,
+     "note_qqe": "QQE не реализован (нет утверждённой формулы)"
+    },
+    "acc": {
+     "score": 35,
+     "flat": false,
+     "vol_ratio": 0.89,
+     "low_touches": 2,
+     "range_pct": 34.6,
+     "distribution": false
+    },
+    "gaps": [
+     {
+      "date": "2026-12-10",
+      "pct": -2.61,
+      "direction": "down",
+      "kind": "runaway",
+      "filled": true
+     },
+     {
+      "date": "2026-12-16",
+      "pct": 3.23,
+      "direction": "up",
+      "kind": "common",
+      "filled": false
+     },
+     {
+      "date": "2026-12-17",
+      "pct": 3.05,
+      "direction": "up",
+      "kind": "common",
+      "filled": false
+     }
+    ],
+    "false_breakout": {
+     "kind": "bear_trap",
+     "bias": "bullish"
+    },
+    "levels": [
+     {
+      "price": 147.87,
+      "touches": 2,
+      "mirror": true
+     },
+     {
+      "price": 167.46,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 181.15,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 188.13,
+      "touches": 2,
+      "mirror": true
+     }
+    ],
+    "setup": {
+     "type": "level_retest",
+     "level": 167.46,
+     "touches": 3,
+     "mirror": true,
+     "entry": 168.01,
+     "entry_zone": [
+      167.46,
+      171.73
+     ],
+     "sl": 158.92,
+     "sl_atr": 1.06,
+     "tps": [
+      181.15,
+      188.13,
+      204.38
+     ],
+     "tp_source": "levels+ATR-проекция",
+     "rr_tp1": 1.45,
+     "rr_tp2": 2.21,
+     "hold": "2–8 недель (swing)"
+    },
+    "tech_score": 58,
+    "volume_confirm": false,
+    "price_above_vwap_ema50": true,
+    "ema50_rising": false
+   },
+   "fundamentals": {
+    "score": 80,
+    "available": 10,
+    "passed": 8,
+    "rows": [
+     {
+      "check": "Revenue growth YoY > 0",
+      "value": -0.084,
+      "ok": false
+     },
+     {
+      "check": "Earnings growth YoY > 0 (прокси EPS/NetIncome)",
+      "value": "N/A",
+      "ok": null
+     },
+     {
+      "check": "P/E > 5",
+      "value": 13.2291,
+      "ok": true
+     },
+     {
+      "check": "P/B > 1",
+      "value": 5.9244,
+      "ok": true
+     },
+     {
+      "check": "ROE > 10%",
+      "value": 0.5281,
+      "ok": true
+     },
+     {
+      "check": "ROA > 5%",
+      "value": 0.1013,
+      "ok": true
+     },
+     {
+      "check": "Debt/Equity < 1.0",
+      "value": 0.526,
+      "ok": true
+     },
+     {
+      "check": "Current Ratio > 1.5",
+      "value": 1.859,
+      "ok": true
+     },
+     {
+      "check": "Quick Ratio > 1.0",
+      "value": 0.992,
+      "ok": false
+     },
+     {
+      "check": "Free Cash Flow > 0",
+      "value": 9107125248.0,
+      "ok": true
+     },
+     {
+      "check": "Avg volume > min",
+      "value": 12894119.0,
+      "ok": true
+     }
+    ],
+    "gate_ok": true,
+    "note": "ROI в бесплатных данных недоступен (N/A). Growth — квартальный YoY по Yahoo."
+   },
+   "halal": {
+    "status": "NEEDS_REVIEW",
+    "calc": {
+     "industry": "semiconductors technology",
+     "debt_to_mcap": 0.089,
+     "cash_to_mcap": 0.043,
+     "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
+    },
+    "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
+   },
+   "news": [
+    {
+     "ticker": "QCOM",
+     "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "tikr.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-cummins?ref=yahoofinancedividend&tlnk=yf-261217-6pxr5ppv&.tsrc=rss"
+     ],
+     "published": "2026-12-17T21:50:21+00:00",
+     "latency_min": 188.5,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "QCOM",
+     "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "tikr.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.tikr.com/blog/qualcomm-climbs-6-as-chip-rally-extends-on-trumps-reported-offer-to-export-more-chips-to-china?ref=yahoofinance&tlnk=yf-261217-29283g4v&.tsrc=rss"
+     ],
+     "published": "2026-12-17T17:44:36+00:00",
+     "latency_min": 434.3,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "QCOM",
+     "title": "What Is Driving Qualcomm Stock?",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "trefis.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.trefis.com/stock/qcom/articles/635925/what-is-driving-qualcomm-stock/2026-12-17?.tsrc=rss"
+     ],
+     "published": "2026-12-17T13:19:00+00:00",
+     "latency_min": 699.9,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "QCOM",
+     "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "247wallst.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://247wallst.com/investing/2026/12/17/qualcomm-is-caught-between-patent-cash-and-a-smartphone-slump-buy-sell-or-hold-the-stock/?.tsrc=rss"
+     ],
+     "published": "2026-12-17T13:04:09+00:00",
+     "latency_min": 714.7,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "QCOM",
+     "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html?.tsrc=rss"
+     ],
+     "published": "2026-12-17T00:17:39+00:00",
+     "latency_min": 1481.2,
+     "sentiment": "neutral",
+     "high_impact": true
+    }
+   ],
+   "earnings_date": "2027-02-03",
+   "gates_failed": [
+    "халяль: NEEDS_REVIEW",
+    "RR до TP1 = 1.45 < 2.0",
+    "цена не выше VWAP/EMA50 либо EMA50 не растёт",
+    "капитал не позволяет открыть позицию с заданным риском"
+   ],
+   "reasons": [
+    "ретест уровня 167.46 (3 касаний, зеркальный)",
+    "weekly тренд не вверх",
+    "объём пробоя не подтверждён"
+   ],
+   "risk": {
+    "shares": 0,
+    "notional_usd": 0.0,
+    "notional_kzt": 0,
+    "risk_usd": 0.0,
+    "risk_kzt": 0,
+    "slippage_usd": 0.0,
+    "fees": {
+     "freedom_broker": "тариф не задан в config",
+     "paydax": "тариф не задан в config"
+    },
+    "fx": 462.80999755859375,
+    "limited_by": "риск"
+   },
+   "status": "WAIT",
+   "only_halal_blocks": false,
+   "six": {
+    "signal": 59,
+    "halal": 42,
+    "momentum": 41,
+    "entry": 70,
+    "catalyst": 30,
+    "risk": 79,
+    "rank": 58.1
    },
    "insider_buys_90d": 0
   },
   {
    "ticker": "ISRG",
    "name": "Intuitive Surgical, Inc.",
-   "generated_at": "2026-12-17T01:54:15.454527+00:00",
-   "composite": 60.5,
+   "generated_at": "2026-12-18T00:59:12.963656+00:00",
+   "composite": 65.0,
    "scores": {
-    "technical": 46,
+    "technical": 56,
     "fundamental": 90,
     "news": 50,
     "accumulation": 65
@@ -1284,22 +1636,20 @@
    "technical": {
     "ok": true,
     "ind": {
-     "price": 401.79,
-     "atr": 13.938,
-     "atr_pct": 3.47,
-     "ema20": 417.67,
-     "ema50": 420.51,
-     "ema200": 429.98,
-     "vwap20": 417.33,
-     "rsi": 41.2,
-     "rel_volume": 0.78,
+     "price": 410.22,
+     "atr": 13.615,
+     "atr_pct": 3.32,
+     "ema20": 416.05,
+     "ema50": 419.61,
+     "ema200": 429.43,
+     "vwap20": 414.83,
+     "rsi": 45.7,
+     "rel_volume": 1.09,
      "macd_hist_pos": false,
      "weekly_up": false,
-     "avg_volume_20": 2166715,
-     "last_bar": "2026-12-15",
+     "avg_volume_20": 2164282,
+     "last_bar": "2026-12-17",
      "spark": [
-      393.38,
-      401.23,
       401.27,
       401.27,
       394.51,
@@ -1387,37 +1737,31 @@
       395.64,
       402.67,
       410.35,
-      401.79
+      401.79,
+      407.17,
+      410.22
      ],
-     "ret63": 0.051,
+     "ret63": 0.0429,
      "above_ema50": false,
      "above_ema200": false,
      "ema50_rising": false,
-     "dist_high_pct": 33.5,
+     "dist_high_pct": 32.1,
      "note_qqe": "QQE не реализован (нет утверждённой формулы)"
     },
     "acc": {
      "score": 65,
      "flat": true,
-     "vol_ratio": 0.86,
-     "low_touches": 5,
+     "vol_ratio": 0.92,
+     "low_touches": 4,
      "range_pct": 22.7,
      "distribution": false
     },
-    "gaps": [
-     {
-      "date": "2026-12-03",
-      "pct": -2.1,
-      "direction": "down",
-      "kind": "runaway",
-      "filled": true
-     }
-    ],
+    "gaps": [],
     "false_breakout": null,
     "levels": [
      {
-      "price": 397.74,
-      "touches": 4,
+      "price": 395.76,
+      "touches": 6,
       "mirror": true
      },
      {
@@ -1448,27 +1792,27 @@
     ],
     "setup": {
      "type": "level_retest",
-     "level": 397.74,
-     "touches": 4,
+     "level": 395.76,
+     "touches": 6,
      "mirror": true,
-     "entry": 401.79,
+     "entry": 410.22,
      "entry_zone": [
-      397.74,
-      404.71
+      395.76,
+      402.57
      ],
-     "sl": 383.8,
-     "sl_atr": 1.29,
+     "sl": 382.14,
+     "sl_atr": 2.06,
      "tps": [
       417.12,
       431.02,
       448.17
      ],
      "tp_source": "levels",
-     "rr_tp1": 0.85,
-     "rr_tp2": 1.63,
+     "rr_tp1": 0.25,
+     "rr_tp2": 0.74,
      "hold": "2–8 недель (swing)"
     },
-    "tech_score": 46,
+    "tech_score": 56,
     "volume_confirm": true,
     "price_above_vwap_ema50": false,
     "ema50_rising": false
@@ -1490,12 +1834,12 @@
      },
      {
       "check": "P/E > 5",
-      "value": 50.2679,
+      "value": 49.6034,
       "ok": true
      },
      {
       "check": "P/B > 1",
-      "value": 8.8279,
+      "value": 8.894,
       "ok": true
      },
      {
@@ -1530,7 +1874,7 @@
      },
      {
       "check": "Avg volume > min",
-      "value": 2328182.0,
+      "value": 2327230.0,
       "ok": true
      }
     ],
@@ -1542,7 +1886,7 @@
     "calc": {
      "industry": "medical instruments & supplies healthcare",
      "debt_to_mcap": 0.0,
-     "cash_to_mcap": 0.029,
+     "cash_to_mcap": 0.028,
      "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
     },
     "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
@@ -1550,7 +1894,7 @@
    "news": [
     {
      "ticker": "ISRG",
-     "title": "Can Intuitive Surgical (ISRG) Stay Reasonable After Its $80 Million Robot Win? - Yahoo Finance",
+     "title": "Is It Worth Investing in Intuitive Surgical (ISRG) Based on Wall Street's Bullish Views?",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
@@ -1560,38 +1904,36 @@
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdi1NQUFsVU80Wi00WTBocWIxSzA2dVk1QjFQQXdnN0E4bUUzTkxoMGs0dDVLUjRxSWlqOTJqSDRnaGFQWDI3Ulp0azRNemxEZVpBbHBXVE4tQzFPMTBiN1lxdnFXbFBXTU40ZHREX25NWHQ0M0o4UjFEVmlGLW5VTTVFcXpZbzZmUlk3U0NjamY0ZGpabTRiWENkbmdLaWRlemlTdWpKMA?oc=5",
-      "https://finance.yahoo.com/markets/stocks/articles/intuitive-surgical-isrg-stay-reasonable-091012022.html?.tsrc=rss"
+      "https://finance.yahoo.com/markets/stocks/articles/worth-investing-intuitive-surgical-isrg-133003716.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T09:10:12+00:00",
-     "latency_min": 1004.0,
+     "published": "2026-12-17T13:30:03+00:00",
+     "latency_min": 689.0,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "ISRG",
-     "title": "Intuitive Surgical Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+     "title": "Buy 3 Large-Cap Non-Tech Laggards of 2026 Likely to Rebound in 2027",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "marketwatch.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRTRIdUltQlNFaDdQTU5uRXZZYUJCM19YQUktVnl6OGxBZFVhM1FfclJmMnZMNFNES0VOazdfbWtyMWNCOVVZQVNIcV9vWjA3dWtXQk1ZaFdZUWozelJqQmxENEg1ZTRLbFZpenFBWmdOTDdqZkdCMmlocXE5U3NvSkltNHhGRGZHeXA2ekNxU2hudDJjSlk2bjNrRW1XSmRDS1JBUjJ2ZWpjUWljeVhzemdlRzBLMnUybkI3OXVVVDNqWmp5Z2lVVTloR1A4SU03RGVUOFpmeEFGNVZFdDNXemNLRUtDaGJTQWFTOExB?oc=5",
-      "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY0dtbU5xMlV0dFVlU2tUa0Z3djV6dmpnTEt1ZEVxalZqa012Y2I1QW56Ums5TGlPRUQxUklRNnVNSWFTT3B0eUU5WVBJTzhVWjd1dGhGZGRValJ1SmVxVC0xYzNma1JjM2V2RVhWdkxDeW82T2pMXzFCZHVjMTFnT0hUZFljN2h6LXd2V21qeUpYMW9mYXpWZ29raHMxVVUxT0ZYcmhTZXRXdzE5endsMDVaU3JNWUo2LWhaTUw5RW9ra0JUSDJMTkNfZ1hya3BER1hUUkxsNG5FZF9jOHpYYWFHVzlzVGFBQW94REpDNA?oc=5"
+      "https://finance.yahoo.com/markets/stocks/articles/buy-3-large-cap-non-123200183.html?.tsrc=rss"
      ],
-     "published": "2026-12-15T21:36:00+00:00",
-     "latency_min": 1698.2,
+     "published": "2026-12-17T12:32:00+00:00",
+     "latency_min": 747.1,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "ISRG",
-     "title": "2 Beaten-Down Stocks to Buy in December and Hold for 10 Years - The Motley Fool",
-     "status": "OUTDATED",
+     "title": "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond",
+     "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
@@ -1600,49 +1942,48 @@
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzU4VFFEZ19aLTJONTRka0Y1T3o4ZTJBdVVTTVVpc2tZWjNhRTNLdmJTSVNBWjNNdExlLXdQUE00Qk8xeHB2WlhBQk16R3VyaTRBSXl6clRBaVBRUUE1RF9JQWJBaUtLaGg0RTI0ZFFiN0dzRFYxTVVDQ3dKTmhNcWtCRzc3SjVNNUlTV1JUSVZYb24tRjlIRzNZMXp3Q3A0SVh5bTZ3VQ?oc=5"
+      "https://www.fool.com/coverage/better-buy/2026/12/16/hims-and-hers-health-vs-intuitive-surgical-here-s-the-stock-i-d-favor-for-2027-and-beyond/?.tsrc=rss"
      ],
-     "published": "2026-12-01T08:00:00+00:00",
-     "latency_min": 22674.2,
-     "sentiment": "bullish",
-     "high_impact": false
-    },
-    {
-     "ticker": "ISRG",
-     "title": "Intuitive Surgical Inc. (ISRG) Stock Price and Data - Business Insider",
-     "status": "OUTDATED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "businessinsider.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51XzNCVUVoNC1FbjBIQkNGNUNMY2x4U1N3M3RWRExod29wa2ZPNjFZc09nWmhYcHpwTDNMMjUzeThtZWdINjRBRy1oeDFwdmx3Z1ctamNRVTBTa0dYTmtPclVYRnFweGJD?oc=5"
-     ],
-     "published": "2026-12-09T00:41:33+00:00",
-     "latency_min": 11592.7,
+     "published": "2026-12-16T20:38:42+00:00",
+     "latency_min": 1700.4,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "ISRG",
-     "title": "ISRG Dec 2026 405.000 put (ISRG261218P00405000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+     "title": "Robotic Visualization Systems Market Forecast to Grow from $2.31 Billion (2026) to $3.44 Billion by 2030, Profiling Intuitive Surgical, Medtronic, Stryker & 17 Other Key Players",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "ca.finance.yahoo.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vRG1uMlZoOXk0Mk9HRVpQRTdWNFEwTmNOSW5xcUxaa1BpTmMtdHJ6cnNKemxQY3lrQXBHbkdmQUd1NUpXcHF0N2FCMF9VU3IyTjRuelQwbzFfZTJaUHMtd3QtTmlhVC1vQ0pxNHdn?oc=5",
-      "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBU3VOS0NvZ0s0c1RoRGtXRkpOTjJYeVFoVDg0ZWQ4eHJuYnp0YjhoclNsRkNIQnA0eElVZG9tWm1aN0F0V3kydzRsUDBJT2dQVV9BdHU0VGdwOEhBbmtYeEROSmQ5Q2hhX29JcTJn?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/robotic-visualization-systems-market-forecast-143200682.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T11:41:01+00:00",
-     "latency_min": 853.2,
+     "published": "2026-12-16T14:32:00+00:00",
+     "latency_min": 2067.1,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "ISRG",
+     "title": "Intuitive Surgical Shares Slid Even Though Sales Rose",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/markets/stocks/articles/intuitive-surgical-shares-slid-even-110943670.html?.tsrc=rss"
+     ],
+     "published": "2026-12-16T11:09:43+00:00",
+     "latency_min": 2269.3,
      "sentiment": "neutral",
      "high_impact": false
     }
@@ -1650,12 +1991,13 @@
    "earnings_date": "2027-01-21",
    "gates_failed": [
     "халяль: NEEDS_REVIEW",
-    "RR до TP1 = 0.85 < 2.0",
+    "стоп шире 2.0 ATR",
+    "RR до TP1 = 0.25 < 2.0",
     "цена не выше VWAP/EMA50 либо EMA50 не растёт",
     "капитал не позволяет открыть позицию с заданным риском"
    ],
    "reasons": [
-    "ретест уровня 397.74 (4 касаний, зеркальный)",
+    "ретест уровня 395.76 (6 касаний, зеркальный)",
     "weekly тренд не вверх",
     "объём пробоя подтверждён"
    ],
@@ -1670,26 +2012,26 @@
      "freedom_broker": "тариф не задан в config",
      "paydax": "тариф не задан в config"
     },
-    "fx": 467.4599914550781,
+    "fx": 462.80999755859375,
     "limited_by": "риск"
    },
    "status": "WAIT",
    "only_halal_blocks": false,
    "six": {
-    "signal": 60,
-    "halal": 54,
-    "momentum": 40,
-    "entry": 70,
+    "signal": 65,
+    "halal": 55,
+    "momentum": 41,
+    "entry": 50,
     "catalyst": 30,
-    "risk": 82,
-    "rank": 58.7
+    "risk": 66,
+    "rank": 54.2
    },
    "insider_buys_90d": 0
   },
   {
    "ticker": "ABT",
    "name": "Abbott Laboratories",
-   "generated_at": "2026-12-17T01:54:14.269309+00:00",
+   "generated_at": "2026-12-18T00:59:20.631721+00:00",
    "composite": 51.7,
    "scores": {
     "technical": 46,
@@ -1700,22 +2042,20 @@
    "technical": {
     "ok": true,
     "ind": {
-     "price": 103.45,
-     "atr": 2.848,
-     "atr_pct": 2.75,
-     "ema20": 105.07,
-     "ema50": 105.02,
-     "ema200": 104.56,
-     "vwap20": 104.97,
-     "rsi": 45.5,
-     "rel_volume": 0.84,
+     "price": 103.69,
+     "atr": 2.79,
+     "atr_pct": 2.69,
+     "ema20": 104.91,
+     "ema50": 104.96,
+     "ema200": 104.55,
+     "vwap20": 104.82,
+     "rsi": 46.4,
+     "rel_volume": 0.87,
      "macd_hist_pos": false,
      "weekly_up": false,
-     "avg_volume_20": 6874740,
-     "last_bar": "2026-12-15",
+     "avg_volume_20": 6963155,
+     "last_bar": "2026-12-17",
      "spark": [
-      107.96,
-      109.05,
       110.23,
       110.59,
       110.57,
@@ -1803,31 +2143,26 @@
       103.18,
       104.1,
       103.67,
-      103.45
+      103.45,
+      104.79,
+      103.69
      ],
-     "ret63": 0.0169,
+     "ret63": 0.0167,
      "above_ema50": false,
      "above_ema200": false,
      "ema50_rising": false,
-     "dist_high_pct": 18.2,
+     "dist_high_pct": 17.9,
      "note_qqe": "QQE не реализован (нет утверждённой формулы)"
     },
     "acc": {
      "score": 65,
      "flat": true,
-     "vol_ratio": 0.86,
+     "vol_ratio": 0.94,
      "low_touches": 2,
      "range_pct": 21.7,
      "distribution": false
     },
     "gaps": [
-     {
-      "date": "2026-12-03",
-      "pct": -3.36,
-      "direction": "down",
-      "kind": "common",
-      "filled": true
-     },
      {
       "date": "2026-12-04",
       "pct": 1.85,
@@ -1874,21 +2209,21 @@
      "level": 102.36,
      "touches": 3,
      "mirror": true,
-     "entry": 103.45,
+     "entry": 103.69,
      "entry_zone": [
       102.36,
-      103.78
+      103.75
      ],
-     "sl": 99.51,
-     "sl_atr": 1.38,
+     "sl": 99.57,
+     "sl_atr": 1.48,
      "tps": [
       109.16,
       116.85,
-      119.21
+      120.18
      ],
      "tp_source": "levels+ATR-проекция",
-     "rr_tp1": 1.45,
-     "rr_tp2": 3.4,
+     "rr_tp1": 1.33,
+     "rr_tp2": 3.19,
      "hold": "2–8 недель (swing)"
     },
     "tech_score": 46,
@@ -1913,12 +2248,12 @@
      },
      {
       "check": "P/E > 5",
-      "value": 39.2472,
+      "value": 38.6903,
       "ok": true
      },
      {
       "check": "P/B > 1",
-      "value": 3.5568,
+      "value": 3.5194,
       "ok": true
      },
      {
@@ -1953,7 +2288,7 @@
      },
      {
       "check": "Avg volume > min",
-      "value": 8707992.0,
+      "value": 8719579.0,
       "ok": true
      }
     ],
@@ -1964,7 +2299,7 @@
     "status": "NEEDS_REVIEW",
     "calc": {
      "industry": "medical devices healthcare",
-     "debt_to_mcap": 0.173,
+     "debt_to_mcap": 0.175,
      "cash_to_mcap": 0.024,
      "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
     },
@@ -1973,26 +2308,26 @@
    "news": [
     {
      "ticker": "ABT",
-     "title": "Abbott Laboratories stock outperforms competitors on strong trading day - MarketWatch",
+     "title": "Meet Wall Street’s Safest Dividend Growers: 4 Companies With Decades of Consecutive Raises",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "marketwatch.com"
+      "247wallst.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZDBNb0VsVnNsUDJzSlJBcXhSejBnSGd3UFV5T29ZcVhPb0J4bzR1VkJWczJCVEY3eTJ3V1pPS3VMZXlXWXBwRVZlTXdIYzR2a1o3bmtCeU9LMklxVHV4eE9RVFVLdERPUXVUUTZpVDQ0bW1wbWp5azNmVWRKZTV3S3hYVVZNbWZ5TENKRnF3OWxPaGFIUDU0RjdwZF9mZXRNdWdHa0puMU1RaEhTOVAzZmtIQjdiSHlTZU1NYnQ0OWVXMFR6djNfVVZqRGloS2lHTF9rTXo0UHBubjNUTlpBcWIxOA?oc=5"
+      "https://247wallst.com/investing/2026/12/17/meet-wall-streets-safest-dividend-growers-4-companies-with-decades-of-consecutive-raises/?.tsrc=rss"
      ],
-     "published": "2026-12-16T21:34:00+00:00",
-     "latency_min": 260.1,
-     "sentiment": "neutral",
-     "high_impact": false
+     "published": "2026-12-17T17:27:58+00:00",
+     "latency_min": 451.3,
+     "sentiment": "bullish",
+     "high_impact": true
     },
     {
      "ticker": "ABT",
-     "title": "Abbott (ABT) Stock May Be 44% Below Fair Value Despite FDA Device Approval - Yahoo Finance",
+     "title": "Should You Continue to Hold Abbott Stock in Your Portfolio?",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
@@ -2002,71 +2337,67 @@
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkdFcmtWM0IxMTRvR2c1djZhN2lJSmNSN0FxRUdzYkpKVEpPOTlkOHVhRlJVOHgtNFlGQllZNGRKajJ4R2ptb1luXy1tSjBmUDEtUEJsWEt6LTN0MlNRQUtGOW9lYW5Fc3hiZk1JLTI1RERucnRIZlhLdC1XY3J6ZGZERlIzTHZabnlfQ19BWEVRZw?oc=5",
-      "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-stock-may-44-211028606.html?.tsrc=rss"
+      "https://finance.yahoo.com/markets/stocks/articles/continue-hold-abbott-stock-portfolio-150200928.html?.tsrc=rss"
      ],
-     "published": "2026-12-15T21:10:28+00:00",
-     "latency_min": 1723.6,
-     "sentiment": "bullish",
-     "high_impact": true
-    },
-    {
-     "ticker": "ABT",
-     "title": "Can Abbott Laboratories Stock Jump 40%? - Trefis",
-     "status": "OUTDATED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "trefis.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxQRGE2T3N4RGw4a3VCeEJQMm4wUDBkaEkxZ3hJUEdVRjN0cVRnLWFQeFNSaHN2a1lXZWhTNGNJbjZ4SGFDV21qb2hmd1lFNGdXSU1tYzVwVXljNjI4ZldBZ2pQMzQxYlRncjVEeldlM3M3SEh1TWMtZlB4X214dTBTYzZYdmVhUkNCekQzMlhhR2FjTXRoRDhqN0ZWT1huQQ?oc=5"
-     ],
-     "published": "2026-12-07T08:00:00+00:00",
-     "latency_min": 14034.1,
+     "published": "2026-12-17T15:02:00+00:00",
+     "latency_min": 597.2,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "ABT",
-     "title": "Abbott (ABT) Stock Moves -1.93%: What You Should Know - Nasdaq",
+     "title": "Abbott (ABT) Rises But Trails Market: What Investors Should Know",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "nasdaq.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUldtYUoteTJCNVhuUEwzeW5wcWFST3ItZmxQQ0VIc3ZzU29rV2JXNk53b1ViQ3gtY2R0aXlZbE1oYjlxaGp0eEFta21pMFh6Nmk3ZWtyZ2dIc1ZUNS1MNXV1LWdfYy16aDdFZXRCVEI2dzczeU5GMExYV2doTnhUdDB6a0cxUQ?oc=5"
+      "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-rises-trails-market-215002076.html?.tsrc=rss"
      ],
-     "published": "2026-12-10T21:50:00+00:00",
-     "latency_min": 8884.1,
+     "published": "2026-12-16T21:50:02+00:00",
+     "latency_min": 1629.2,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "ABT",
-     "title": "ABT Jan 2027 100.000 put (ABT270129P00100000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "title": "Drug Device Combination Products Market Forecast to Grow from $265.17 Billion (2026) to $415.22 Billion by 2031, Profiling Abbott, Medtronic, Novo Nordisk & 24 Other Key Players",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "ca.finance.yahoo.com",
-      "uk.finance.yahoo.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1udURIY3hhS2N2NThHOVBxazc1V3dUMVdTd1NkbUdfTXNEX3pEMXZjbmVmTlBSU3hrdGdBTE1yWFpMYzhsR1R0RVFDdFlvTXphUkd2TzZpNlAxOTZjQ1pYNVk5a0M?oc=5",
-      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qYUhoYmlCaVZFZk5jenFlZm5QQ014M1k0VkE4UXZkV3ZJVWYtVElOVjFGUjBrQXVWSC14M1l2SXZsYWpmSWR4Z0xabVViMEJTWHp6XzhxSzVpemYxb19BUXFGVXg?oc=5",
-      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MakIwTzFCbEM5UDhGZVp4ZXNCUUN2TmdPNS1iTDJobGdZTEtwUGJWVlZwaUpYNlAzZU1XRkstNDBQN0R3UDI1R1VQS003Q0NwakN1Uy03ZG1rTFJTdGlRQTltT0s?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/drug-device-combination-products-market-155000938.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T07:39:59+00:00",
-     "latency_min": 1094.1,
+     "published": "2026-12-16T15:50:00+00:00",
+     "latency_min": 1989.2,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "ABT",
+     "title": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Payouts for 50+ Years",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "247wallst.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://247wallst.com/investing/2026/12/16/retirees-4-unstoppable-dividend-king-healthcare-stocks-that-have-raised-payouts-for-50-years/?.tsrc=rss"
+     ],
+     "published": "2026-12-16T13:52:40+00:00",
+     "latency_min": 2106.6,
      "sentiment": "neutral",
      "high_impact": false
     }
@@ -2075,416 +2406,12 @@
    "gates_failed": [
     "халяль: NEEDS_REVIEW",
     "не пройден фундаментальный чек-лист / мало данных",
-    "RR до TP1 = 1.45 < 2.0",
-    "цена не выше VWAP/EMA50 либо EMA50 не растёт"
-   ],
-   "reasons": [
-    "ретест уровня 102.36 (3 касаний, зеркальный)",
-    "weekly тренд не вверх",
-    "объём пробоя не подтверждён"
-   ],
-   "risk": {
-    "shares": 1,
-    "notional_usd": 103.45,
-    "notional_kzt": 48359,
-    "risk_usd": 3.94,
-    "risk_kzt": 1842,
-    "slippage_usd": 0.21,
-    "fees": {
-     "freedom_broker": "тариф не задан в config",
-     "paydax": "тариф не задан в config"
-    },
-    "fx": 467.4599914550781,
-    "limited_by": "риск"
-   },
-   "status": "WAIT",
-   "only_halal_blocks": false,
-   "six": {
-    "signal": 52,
-    "halal": 25,
-    "momentum": 46,
-    "entry": 60,
-    "catalyst": 30,
-    "risk": 74,
-    "rank": 53.1
-   },
-   "insider_buys_90d": 0
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron Technology, Inc.",
-   "generated_at": "2026-12-17T01:54:17.803892+00:00",
-   "composite": 54.4,
-   "scores": {
-    "technical": 42,
-    "fundamental": 100,
-    "news": 50,
-    "accumulation": 20
-   },
-   "technical": {
-    "ok": true,
-    "ind": {
-     "price": 743.26,
-     "atr": 61.097,
-     "atr_pct": 8.22,
-     "ema20": 726.21,
-     "ema50": 786.41,
-     "ema200": 756.38,
-     "vwap20": 696.29,
-     "rsi": 50.4,
-     "rel_volume": 1.1,
-     "macd_hist_pos": true,
-     "weekly_up": false,
-     "avg_volume_20": 39468205,
-     "last_bar": "2026-12-15",
-     "spark": [
-      860.86,
-      868.38,
-      911.15,
-      949.68,
-      971.51,
-      1011.59,
-      940.61,
-      936.96,
-      974.18,
-      966.63,
-      910.29,
-      932.82,
-      938.25,
-      935.24,
-      932.71,
-      958.58,
-      933.29,
-      955.93,
-      958.01,
-      1016.43,
-      1000.1,
-      1027.61,
-      977.26,
-      975.11,
-      923.88,
-      927.45,
-      926.4,
-      977.35,
-      1015.64,
-      1043.8,
-      1095.99,
-      1071.71,
-      1080.36,
-      1082.11,
-      1053.81,
-      1064.91,
-      1064.94,
-      1097.22,
-      1074.72,
-      1063.79,
-      1045.4,
-      1087.83,
-      1035.68,
-      1028.84,
-      988.88,
-      953.04,
-      914.13,
-      931.24,
-      878.84,
-      904.9,
-      896.07,
-      913.67,
-      856.49,
-      877.55,
-      903.7,
-      928.76,
-      983.23,
-      934.27,
-      884.74,
-      833.59,
-      855.1,
-      795.23,
-      656.39,
-      690.0,
-      733.15,
-      725.11,
-      811.3,
-      798.44,
-      778.31,
-      719.02,
-      712.42,
-      705.27,
-      690.44,
-      594.51,
-      707.7,
-      629.79,
-      601.25,
-      646.95,
-      690.46,
-      731.58,
-      719.51,
-      761.1,
-      727.08,
-      678.12,
-      665.15,
-      739.08,
-      709.77,
-      756.75,
-      739.65,
-      743.26
-     ],
-     "ret63": -0.1977,
-     "above_ema50": false,
-     "above_ema200": false,
-     "ema50_rising": false,
-     "dist_high_pct": 40.8,
-     "note_qqe": "QQE не реализован (нет утверждённой формулы)"
-    },
-    "acc": {
-     "score": 20,
-     "flat": false,
-     "vol_ratio": 0.74,
-     "low_touches": 1,
-     "range_pct": 65.9,
-     "distribution": false
-    },
-    "gaps": [
-     {
-      "date": "2026-12-04",
-      "pct": -5.47,
-      "direction": "down",
-      "kind": "runaway",
-      "filled": true
-     },
-     {
-      "date": "2026-12-07",
-      "pct": -6.18,
-      "direction": "down",
-      "kind": "runaway",
-      "filled": true
-     }
-    ],
-    "false_breakout": null,
-    "levels": [
-     {
-      "price": 651.96,
-      "touches": 3,
-      "mirror": true
-     },
-     {
-      "price": 851.67,
-      "touches": 2,
-      "mirror": true
-     },
-     {
-      "price": 893.82,
-      "touches": 3,
-      "mirror": true
-     }
-    ],
-    "setup": {
-     "type": "level_retest",
-     "level": 651.96,
-     "touches": 3,
-     "mirror": true,
-     "entry": 743.26,
-     "entry_zone": [
-      651.96,
-      682.51
-     ],
-     "sl": 590.87,
-     "sl_atr": 2.49,
-     "tps": [
-      851.67,
-      893.82,
-      990.4
-     ],
-     "tp_source": "levels",
-     "rr_tp1": 0.71,
-     "rr_tp2": 0.99,
-     "hold": "2–8 недель (swing)"
-    },
-    "tech_score": 42,
-    "volume_confirm": false,
-    "price_above_vwap_ema50": false,
-    "ema50_rising": false
-   },
-   "fundamentals": {
-    "score": 100,
-    "available": 11,
-    "passed": 11,
-    "rows": [
-     {
-      "check": "Revenue growth YoY > 0",
-      "value": 3.793,
-      "ok": true
-     },
-     {
-      "check": "Earnings growth YoY > 0 (прокси EPS/NetIncome)",
-      "value": 10.595,
-      "ok": true
-     },
-     {
-      "check": "P/E > 5",
-      "value": 10.7349,
-      "ok": true
-     },
-     {
-      "check": "P/B > 1",
-      "value": 6.5532,
-      "ok": true
-     },
-     {
-      "check": "ROE > 10%",
-      "value": 0.8826,
-      "ok": true
-     },
-     {
-      "check": "ROA > 5%",
-      "value": 0.4456,
-      "ok": true
-     },
-     {
-      "check": "Debt/Equity < 1.0",
-      "value": 0.0374,
-      "ok": true
-     },
-     {
-      "check": "Current Ratio > 1.5",
-      "value": 3.314,
-      "ok": true
-     },
-     {
-      "check": "Quick Ratio > 1.0",
-      "value": 2.898,
-      "ok": true
-     },
-     {
-      "check": "Free Cash Flow > 0",
-      "value": 29140250624.0,
-      "ok": true
-     },
-     {
-      "check": "Avg volume > min",
-      "value": 32176300.0,
-      "ok": true
-     }
-    ],
-    "gate_ok": true,
-    "note": "ROI в бесплатных данных недоступен (N/A). Growth — квартальный YoY по Yahoo."
-   },
-   "halal": {
-    "status": "NEEDS_REVIEW",
-    "calc": {
-     "industry": "semiconductors technology",
-     "debt_to_mcap": 0.006,
-     "cash_to_mcap": 0.048,
-     "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
-    },
-    "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
-   },
-   "news": [
-    {
-     "ticker": "MU",
-     "title": "Micron Technology Stock Is Surging Wednesday: What's Going On? - Benzinga",
-     "status": "UNCONFIRMED",
-     "red_flags": [],
-     "sources": [
-      "benzinga.com"
-     ],
-     "best_tier": 2,
-     "links": [
-      "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlN3akpHX2xZak1EZVJPNWNqa2k1RlBubkxFcGR4Z1lSVlNjV2lDVXcyVUg5OFpSTURXMmlOYWhtSmpzN2hhRTNnSFluSk90LUdpRnJDSmZPZ2ZITXZpU2ZTaXk2Vno1LTlIWE5lNkNVb010THNVcHVOVUdXa0toWnVzdmNkWnJvRWxjR004Q1BtdHloLXZCTDNPMnpnNnJPWGRLcVNQMGw3cE9wNWtCTlFB?oc=5"
-     ],
-     "published": "2026-12-16T13:12:41+00:00",
-     "latency_min": 761.6,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "MU",
-     "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings - Yahoo Finance",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "finance.yahoo.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5"
-     ],
-     "published": "2026-12-16T18:06:52+00:00",
-     "latency_min": 467.4,
-     "sentiment": "bullish",
-     "high_impact": true
-    },
-    {
-     "ticker": "MU",
-     "title": "MU Stock $779: Chip Rally One Day Before Q1 Results - FinanceFeeds",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "financefeeds.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTUzeE9KamlJbGc5QklGSDIxMHBrWUdNRThlV1luRVdLOHVBZGVhbWtyRG5RMExWdHhRT3BqUGwyQVhGcV9seUhRMGZyV0JFU1ktejlLUnh6N3IzQ0hZWDZsRmJwOFFubmtxOEdFOGl6UG5lRmE5UjNqZFlUUjE3RUc1eDd2dnNXOEhrQU14WFpzc215TVNBVWJWaUdXdXpNQlR1Qll3N29Gek02Skxj?oc=5"
-     ],
-     "published": "2026-12-17T01:37:22+00:00",
-     "latency_min": 16.9,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "MU",
-     "title": "Micron (NASDAQ: MU) stock surges 7.9% after Apple deal ahead of Q1 earnings - Beinsure",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "beinsure.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jMU1vdUZJYWZxVE5GbzZoOThoYjVuWjk5QWlEUDZJYnVhVGNNbHoxOE9fZjJabDhqOXBXbU5ReHdvUE4yTUdkU0Jtcm5KWE9ZZnJBNElFazlaN0FaLTF1N3JkaXRqS1RGaFJxSnB5X1NfMUNZQmREbUtRSGlTVjQ?oc=5"
-     ],
-     "published": "2026-12-17T00:23:15+00:00",
-     "latency_min": 91.0,
-     "sentiment": "bullish",
-     "high_impact": true
-    },
-    {
-     "ticker": "MU",
-     "title": "Why is MU Stock Rising Today? - Stocktwits",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "stocktwits.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQY3BQSzdHZ055dFlRVm1zdU4xZWo3Y0s4RGZzcVFCc0pUNUYyaEswbjV4Q1hPTm1IODUzX0FzTE1MTHlSaTZZaDZlc2h5bElmLTZuSXlpY0JOVjZNV0szYWs0VGJqa3VJWThnSlAwdGwzamVtTnFydFZxajI4UDZfOEp2VnM3bU5jcmZIeXRKY3FmYlpaMVZTY25DeWk4Rkc0SWZPQUo4RWdFWWNCYi14OEhvWEFGX1RSejF5eVJHeEg2V2k4VWE1U0hvZ094N2k1NDFkaFE3dnpoX0NEWkRnM0QxWnNiRmlJcXc?oc=5"
-     ],
-     "published": "2026-12-16T20:57:05+00:00",
-     "latency_min": 297.2,
-     "sentiment": "neutral",
-     "high_impact": false
-    }
-   ],
-   "earnings_date": "2026-12-17",
-   "gates_failed": [
-    "халяль: NEEDS_REVIEW",
-    "стоп шире 2.0 ATR",
-    "RR до TP1 = 0.71 < 2.0",
-    "отчёт 2026-12-17 — gap risk",
+    "RR до TP1 = 1.33 < 2.0",
     "цена не выше VWAP/EMA50 либо EMA50 не растёт",
     "капитал не позволяет открыть позицию с заданным риском"
    ],
    "reasons": [
-    "ретест уровня 651.96 (3 касаний, зеркальный)",
+    "ретест уровня 102.36 (3 касаний, зеркальный)",
     "weekly тренд не вверх",
     "объём пробоя не подтверждён"
    ],
@@ -2499,52 +2426,50 @@
      "freedom_broker": "тариф не задан в config",
      "paydax": "тариф не задан в config"
     },
-    "fx": 467.4599914550781,
+    "fx": 462.80999755859375,
     "limited_by": "риск"
    },
    "status": "WAIT",
    "only_halal_blocks": false,
    "six": {
-    "signal": 54,
-    "halal": 50,
-    "momentum": 21,
-    "entry": 40,
-    "catalyst": 40,
-    "risk": 1,
-    "rank": 38.9
+    "signal": 52,
+    "halal": 25,
+    "momentum": 44,
+    "entry": 60,
+    "catalyst": 30,
+    "risk": 74,
+    "rank": 52.8
    },
    "insider_buys_90d": 0
   },
   {
    "ticker": "DHR",
    "name": "Danaher Corporation",
-   "generated_at": "2026-12-17T01:54:16.663004+00:00",
-   "composite": 61.1,
+   "generated_at": "2026-12-18T00:58:46.850366+00:00",
+   "composite": 72.4,
    "scores": {
-    "technical": 44,
+    "technical": 73,
     "fundamental": 82,
     "news": 50,
-    "accumulation": 89
+    "accumulation": 77
    },
    "technical": {
     "ok": true,
     "ind": {
-     "price": 221.93,
-     "atr": 5.641,
-     "atr_pct": 2.54,
-     "ema20": 227.43,
-     "ema50": 225.72,
-     "ema200": 212.07,
-     "vwap20": 227.13,
-     "rsi": 42.6,
-     "rel_volume": 1.44,
-     "macd_hist_pos": false,
-     "weekly_up": false,
-     "avg_volume_20": 3167835,
-     "last_bar": "2026-12-15",
+     "price": 234.16,
+     "atr": 5.863,
+     "atr_pct": 2.5,
+     "ema20": 228.4,
+     "ema50": 226.26,
+     "ema200": 212.44,
+     "vwap20": 227.42,
+     "rsi": 56.8,
+     "rel_volume": 0.89,
+     "macd_hist_pos": true,
+     "weekly_up": true,
+     "avg_volume_20": 3216912,
+     "last_bar": "2026-12-17",
      "spark": [
-      209.0,
-      207.07,
       205.43,
       203.53,
       202.09,
@@ -2632,19 +2557,21 @@
       222.15,
       222.37,
       223.59,
-      221.93
+      221.93,
+      231.24,
+      234.16
      ],
-     "ret63": 0.067,
-     "above_ema50": false,
+     "ret63": 0.1075,
+     "above_ema50": true,
      "above_ema200": true,
      "ema50_rising": true,
-     "dist_high_pct": 8.0,
+     "dist_high_pct": 3.0,
      "note_qqe": "QQE не реализован (нет утверждённой формулы)"
     },
     "acc": {
-     "score": 89,
+     "score": 77,
      "flat": true,
-     "vol_ratio": 1.28,
+     "vol_ratio": 1.26,
      "low_touches": 2,
      "range_pct": 12.0,
      "distribution": false
@@ -2652,11 +2579,6 @@
     "gaps": [],
     "false_breakout": null,
     "levels": [
-     {
-      "price": 173.94,
-      "touches": 2,
-      "mirror": true
-     },
      {
       "price": 187.91,
       "touches": 2,
@@ -2690,9 +2612,9 @@
     ],
     "setup": {
      "type": "early_breakout",
-     "level": 225.73
+     "level": 238.71
     },
-    "tech_score": 44
+    "tech_score": 73
    },
    "fundamentals": {
     "score": 82,
@@ -2711,12 +2633,12 @@
      },
      {
       "check": "P/E > 5",
-      "value": 38.2848,
+      "value": 38.7682,
       "ok": true
      },
      {
       "check": "P/B > 1",
-      "value": 3.0334,
+      "value": 3.0717,
       "ok": true
      },
      {
@@ -2751,7 +2673,7 @@
      },
      {
       "check": "Avg volume > min",
-      "value": 4007638.0,
+      "value": 3982526.0,
       "ok": true
      }
     ],
@@ -2762,8 +2684,8 @@
     "status": "NEEDS_REVIEW",
     "calc": {
      "industry": "diagnostics & research healthcare",
-     "debt_to_mcap": 0.171,
-     "cash_to_mcap": 0.035,
+     "debt_to_mcap": 0.169,
+     "cash_to_mcap": 0.034,
      "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
     },
     "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
@@ -2771,102 +2693,98 @@
    "news": [
     {
      "ticker": "DHR",
-     "title": "DHR Stock Quote Price and Forecast - CNN",
+     "title": "Is Danaher (DHR) Undervalued Following Reaccelerating Biotech Orders And Leadership Changes?",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "cnn.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4Rm1TOUhXVUFJUi1WdGNiRGo0LVZ6WlhMeE05SjhnUE80SHQ2dWQ2SUxOa00yV0R4R3dvVHhxQnpnaU50YXJXdmU5WFBsN2s?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/danaher-dhr-undervalued-following-reaccelerating-171357366.html?.tsrc=rss"
      ],
-     "published": "2026-12-15T19:25:25+00:00",
-     "latency_min": 1828.8,
+     "published": "2026-12-17T17:13:57+00:00",
+     "latency_min": 464.4,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "DHR",
-     "title": "Why Danaher (DHR) Stock Is Up Today - Quiver Quantitative",
+     "title": "Digital PCR and Real-Time PCR Market Forecast to Grow from $10.53 Billion (2026) to $15.42 Billion by 2031, Profiling Danaher, Roche, Thermo Fisher Scientific & 26 Other Key Players",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "quiverquant.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMifEFVX3lxTE84bUM5LXYwWVJXZmluQ2RKSWpGV3QteDVpbkpHWVZmNFJhNUxnTHliWVZqUG90X1VxaDVnekFVTkpCMWY2cXRzNUhQMm9DUTI3VTg2c1J3MG44Z0ZBQ1BMMXl5Ym16emhiSkZtMmtzcDZpcnRMbEZ5MzV6WUM?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/digital-pcr-real-time-pcr-161400383.html?.tsrc=rss",
+      "https://finance.yahoo.com/healthcare/articles/digital-pathology-market-forecast-grow-160900650.html?.tsrc=rss",
+      "https://finance.yahoo.com/healthcare/articles/high-throughput-screening-market-forecast-161700269.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T18:36:00+00:00",
-     "latency_min": 438.3,
+     "published": "2026-12-17T16:14:00+00:00",
+     "latency_min": 524.4,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "DHR",
-     "title": "DHR Jan 2029 135.000 put (DHR290119P00135000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "status": "CORROBORATED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "ca.finance.yahoo.com",
-      "sg.finance.yahoo.com",
-      "uk.finance.yahoo.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDUXVDX1JBelFMSi1KU2U2Ul9wQzhGUEpmWDBDMDI5ZlI0QnNtTmI5T3MteVk4SFFUT2dTMXpnTHdiLVI0aVplQUhqNURiOXVQQjBfaHlPYk10ektyc0tUSENRUHQ?oc=5",
-      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9veTY4UjNfbDB1UjhaOG9RU1BMdllZZHotMjFkWk9jbzBpV0x2SFdlSjVRSjVCcFVxVXlqb0dPVms5TGREYUVjNWRlYXNDUHNCZjFsNmNBMUxWaXFhMC0tWDhIcDY?oc=5",
-      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sM2hyNktwUlNyeDhaYjI2WVZkVmtMMWdSTzM2UkttWXVlbVV1VnhYZGM0NWJMcF90Z1VZRlFYWUxCSnIxeHZhcEt3aEdCdFBtOE1vZlRlVHhickxKR3M4TW8xUEI?oc=5"
-     ],
-     "published": "2026-12-16T13:32:23+00:00",
-     "latency_min": 741.9,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "DHR",
-     "title": "A Look at Danaher Corp (DHR) After 4.2% Gain -- GF Value $241.40 vs Price $231.24 - GuruFocus",
+     "title": "Genedata Announces New Partnership to Automate CMC Operations",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "gurufocus.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcENPYUNHdUNwOHVwZTFtQ21TNGZsbU5PYzhybWtyWXZuajZuTzdDY2FaMDVBN0dnY3pyX2dGTlIwVVQwRXZ2azJWWTk0cU1ONndNa2hLdmxjSGhubTgxU1pkTmp5ZERIX3I1U1BnRTlnTE1uQ0hjNl96SkpNMTZiVm51bHNMbWNILU1iODMwMTdFVExzOGpPaHlpcGF0d1FwREtrXzJQM1RQWk45THc?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/genedata-announces-partnership-automate-cmc-130000747.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T22:22:51+00:00",
-     "latency_min": 211.4,
+     "published": "2026-12-17T13:00:00+00:00",
+     "latency_min": 718.4,
      "sentiment": "neutral",
-     "high_impact": false
+     "high_impact": true
     },
     {
      "ticker": "DHR",
-     "title": "DHR Jan 2029 105.000 put (DHR290119P00105000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+     "title": "Danaher Corporation (DHR) Rallied on Biotechnology Customer Order Reacceleration",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "au.finance.yahoo.com",
-      "ca.finance.yahoo.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wMDJibDRCVFIyUTg2UzlLb2J2SU5ja2FhSzBrUThqdkdHMmlGZ2ktUDhHWUtpUVRfX2VQcGtjVnlDOU5HcHdJemROY1h1ckliUkVnRUkwVm5TV29UZ2Z1VE1pX0RoZFlhYWZmTA?oc=5",
-      "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kZnlQTlRvUlJtVXJLVkg1cGx6RlNmOFdPVjBtUzZYZXZMSENhVkpCNzBxUG8tZ016aUZ0SEx1MktuV3FQSzBNREQ3WFBKS3JSbE1CdW90Tmo3eEcxRnM4UUY1ejdzRjJFaXJtbA?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/danaher-corporation-dhr-rallied-biotechnology-144921200.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T13:17:26+00:00",
-     "latency_min": 756.8,
+     "published": "2026-12-16T14:49:21+00:00",
+     "latency_min": 2049.0,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "DHR",
+     "title": "Thermo Fisher, Other Life Science Tools Companies' Recovery Gains Traction in 2026, BofA Securities Says",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/healthcare/articles/thermo-fisher-other-life-science-161124408.html?.tsrc=rss"
+     ],
+     "published": "2026-12-15T16:11:24+00:00",
+     "latency_min": 3407.0,
      "sentiment": "neutral",
      "high_impact": false
     }
@@ -2874,252 +2792,658 @@
    "earnings_date": "2027-01-27",
    "gates_failed": [],
    "reasons": [
-    "цена у сопротивления 225.73, накопление 89/100 — вход не подтверждён"
+    "цена у сопротивления 238.71, накопление 77/100 — вход не подтверждён"
    ],
    "status": "WATCHLIST",
    "six": {
-    "signal": 61,
+    "signal": 72,
     "halal": 26,
-    "momentum": 78,
+    "momentum": 93,
     "entry": 55,
     "catalyst": 30,
     "risk": 96,
-    "rank": 62.5
+    "rank": 69.1
    },
    "insider_buys_90d": 0
   },
   {
-   "ticker": "TMO",
-   "name": "Thermo Fisher Scientific Inc",
-   "generated_at": "2026-12-17T01:54:34.955984+00:00",
-   "composite": 58.0,
+   "ticker": "SNPS",
+   "name": "Synopsys, Inc.",
+   "generated_at": "2026-12-18T00:58:52.846685+00:00",
+   "composite": 64.9,
    "scores": {
-    "technical": 34,
-    "fundamental": 100,
+    "technical": 72,
+    "fundamental": 55,
     "news": 50,
-    "accumulation": 68
+    "accumulation": 75
    },
    "technical": {
     "ok": true,
     "ind": {
-     "price": 662.67,
-     "atr": 18.417,
-     "atr_pct": 2.78,
-     "ema20": 686.6,
-     "ema50": 679.08,
-     "ema200": 605.78,
-     "vwap20": 687.91,
-     "rsi": 40.6,
-     "rel_volume": 1.12,
-     "macd_hist_pos": false,
-     "weekly_up": false,
-     "avg_volume_20": 1852020,
-     "last_bar": "2026-12-15",
+     "price": 474.32,
+     "atr": 20.635,
+     "atr_pct": 4.35,
+     "ema20": 440.32,
+     "ema50": 440.44,
+     "ema200": 444.41,
+     "vwap20": 432.22,
+     "rsi": 60.1,
+     "rel_volume": 0.98,
+     "macd_hist_pos": true,
+     "weekly_up": true,
+     "avg_volume_20": 2121338,
+     "last_bar": "2026-12-17",
      "spark": [
-      598.81,
-      604.11,
-      602.13,
-      595.02,
-      587.43,
-      584.65,
-      588.18,
-      612.64,
-      626.63,
-      628.35,
-      627.82,
-      627.23,
-      632.78,
-      629.78,
-      621.27,
-      616.2,
-      599.62,
-      607.65,
-      617.52,
-      612.88,
-      602.14,
-      604.8,
-      602.3,
-      608.93,
-      612.72,
-      640.94,
-      647.98,
-      657.86,
-      650.99,
-      658.3,
-      658.06,
-      664.83,
-      677.92,
-      674.53,
-      678.13,
-      679.13,
-      674.58,
-      652.05,
-      654.34,
-      676.29,
-      656.12,
-      661.6,
-      651.52,
-      657.56,
-      661.78,
-      662.58,
-      672.73,
-      696.0,
-      689.52,
-      678.91,
-      686.89,
-      693.53,
-      676.07,
-      673.35,
-      684.41,
-      692.54,
-      703.66,
-      708.68,
-      696.51,
-      682.17,
-      697.85,
-      705.67,
-      676.47,
-      694.27,
-      721.13,
-      717.7,
-      717.21,
-      698.95,
-      699.73,
-      690.85,
-      686.31,
-      692.26,
-      688.27,
-      669.07,
-      687.6,
-      695.13,
-      685.04,
-      682.56,
-      687.42,
-      676.49,
-      702.01,
-      694.02,
-      705.43,
-      708.84,
-      713.65,
-      695.91,
-      673.41,
-      670.87,
-      671.92,
-      662.67
+      412.32,
+      411.75,
+      421.5,
+      413.22,
+      404.41,
+      401.24,
+      397.92,
+      397.87,
+      394.51,
+      408.79,
+      410.0,
+      464.89,
+      442.61,
+      439.59,
+      414.82,
+      415.97,
+      416.31,
+      393.84,
+      392.03,
+      393.22,
+      397.17,
+      397.38,
+      381.43,
+      367.7,
+      378.47,
+      381.17,
+      384.97,
+      401.85,
+      409.24,
+      413.06,
+      424.91,
+      425.76,
+      417.61,
+      415.09,
+      434.94,
+      490.54,
+      489.9,
+      488.47,
+      505.17,
+      502.67,
+      497.75,
+      509.99,
+      502.51,
+      494.51,
+      479.93,
+      468.11,
+      454.63,
+      454.58,
+      447.62,
+      451.19,
+      422.48,
+      430.14,
+      454.33,
+      474.42,
+      481.89,
+      490.19,
+      467.61,
+      466.08,
+      462.88,
+      462.95,
+      440.31,
+      450.46,
+      466.97,
+      459.95,
+      462.12,
+      462.69,
+      455.2,
+      441.33,
+      435.51,
+      434.01,
+      430.91,
+      396.17,
+      426.99,
+      414.82,
+      405.09,
+      420.07,
+      427.39,
+      435.92,
+      427.35,
+      425.95,
+      406.45,
+      399.9,
+      419.81,
+      457.33,
+      442.37,
+      435.0,
+      453.55,
+      447.22,
+      451.12,
+      474.32
      ],
-     "ret63": 0.0227,
-     "above_ema50": false,
+     "ret63": 0.2321,
+     "above_ema50": true,
      "above_ema200": true,
      "ema50_rising": true,
-     "dist_high_pct": 8.9,
+     "dist_high_pct": 12.1,
      "note_qqe": "QQE не реализован (нет утверждённой формулы)"
     },
     "acc": {
-     "score": 68,
+     "score": 75,
      "flat": true,
-     "vol_ratio": 1.18,
-     "low_touches": 1,
-     "range_pct": 13.5,
+     "vol_ratio": 0.82,
+     "low_touches": 2,
+     "range_pct": 27.4,
      "distribution": false
     },
-    "gaps": [],
+    "gaps": [
+     {
+      "date": "2026-12-04",
+      "pct": -3.09,
+      "direction": "down",
+      "kind": "runaway",
+      "filled": true
+     },
+     {
+      "date": "2026-12-09",
+      "pct": 7.43,
+      "direction": "up",
+      "kind": "common",
+      "filled": false
+     },
+     {
+      "date": "2026-12-17",
+      "pct": 3.1,
+      "direction": "up",
+      "kind": "common",
+      "filled": false
+     }
+    ],
+    "false_breakout": {
+     "kind": "bear_trap",
+     "bias": "bullish"
+    },
+    "levels": [
+     {
+      "price": 364.27,
+      "touches": 2,
+      "mirror": false
+     },
+     {
+      "price": 389.18,
+      "touches": 4,
+      "mirror": true
+     },
+     {
+      "price": 408.17,
+      "touches": 4,
+      "mirror": true
+     },
+     {
+      "price": 440.04,
+      "touches": 4,
+      "mirror": true
+     },
+     {
+      "price": 451.93,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 467.11,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 492.0,
+      "touches": 2,
+      "mirror": true
+     },
+     {
+      "price": 516.1,
+      "touches": 2,
+      "mirror": true
+     },
+     {
+      "price": 537.34,
+      "touches": 2,
+      "mirror": false
+     }
+    ],
+    "setup": null,
+    "tech_score": 72
+   },
+   "fundamentals": {
+    "score": 55,
+    "available": 11,
+    "passed": 6,
+    "rows": [
+     {
+      "check": "Revenue growth YoY > 0",
+      "value": 0.159,
+      "ok": true
+     },
+     {
+      "check": "Earnings growth YoY > 0 (прокси EPS/NetIncome)",
+      "value": -0.65,
+      "ok": false
+     },
+     {
+      "check": "P/E > 5",
+      "value": 115.4063,
+      "ok": true
+     },
+     {
+      "check": "P/B > 1",
+      "value": 2.9522,
+      "ok": true
+     },
+     {
+      "check": "ROE > 10%",
+      "value": 0.0268,
+      "ok": false
+     },
+     {
+      "check": "ROA > 5%",
+      "value": 0.0183,
+      "ok": false
+     },
+     {
+      "check": "Debt/Equity < 1.0",
+      "value": 0.3536,
+      "ok": true
+     },
+     {
+      "check": "Current Ratio > 1.5",
+      "value": 1.283,
+      "ok": false
+     },
+     {
+      "check": "Quick Ratio > 1.0",
+      "value": 0.967,
+      "ok": false
+     },
+     {
+      "check": "Free Cash Flow > 0",
+      "value": 3470326016.0,
+      "ok": true
+     },
+     {
+      "check": "Avg volume > min",
+      "value": 2206238.0,
+      "ok": true
+     }
+    ],
+    "gate_ok": false,
+    "note": "ROI в бесплатных данных недоступен (N/A). Growth — квартальный YoY по Yahoo."
+   },
+   "halal": {
+    "status": "NEEDS_REVIEW",
+    "calc": {
+     "industry": "software - infrastructure technology",
+     "debt_to_mcap": 0.12,
+     "cash_to_mcap": 0.04,
+     "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
+    },
+    "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
+   },
+   "news": [
+    {
+     "ticker": "SNPS",
+     "title": "Why Synopsys, Inc. (SNPS) Could Be One of the Biggest AI Winners Through 2030",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/technology/ai/articles/why-synopsys-inc-snps-could-172341625.html?.tsrc=rss"
+     ],
+     "published": "2026-12-17T17:23:41+00:00",
+     "latency_min": 455.1,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "SNPS",
+     "title": "Oracle, ServiceNow and Snowflake Among Mizuho's Top Software Stock Picks for 2027",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/technology/articles/oracle-servicenow-snowflake-among-mizuhos-164353466.html?.tsrc=rss"
+     ],
+     "published": "2026-12-17T16:43:53+00:00",
+     "latency_min": 494.9,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "SNPS",
+     "title": "Will Synopsys' IP Portfolio Benefit From the Rise of Physical AI?",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/technology/ai/articles/synopsys-ip-portfolio-benefit-rise-135900986.html?.tsrc=rss"
+     ],
+     "published": "2026-12-17T13:59:00+00:00",
+     "latency_min": 659.8,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "SNPS",
+     "title": "Synopsys (SNPS) To Showcase AI Engineering Tools At CES 2027",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/technology/ai/articles/synopsys-snps-showcase-ai-engineering-131144334.html?.tsrc=rss",
+      "https://finance.yahoo.com/technology/ai/articles/synopsys-showcase-ai-powered-engineering-183100809.html?.tsrc=rss"
+     ],
+     "published": "2026-12-17T13:11:44+00:00",
+     "latency_min": 707.0,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "SNPS",
+     "title": "Wells Fargo lists 8 chips stocks to buy for 2027",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-lists-8-chips-120742769.html?.tsrc=rss"
+     ],
+     "published": "2026-12-17T12:07:42+00:00",
+     "latency_min": 771.1,
+     "sentiment": "neutral",
+     "high_impact": false
+    }
+   ],
+   "earnings_date": "2027-02-24",
+   "gates_failed": [],
+   "reasons": [],
+   "status": "WATCHLIST",
+   "six": {
+    "signal": 65,
+    "halal": 36,
+    "momentum": 96,
+    "entry": 30,
+    "catalyst": 30,
+    "risk": 89,
+    "rank": 59.8
+   },
+   "insider_buys_90d": 0
+  },
+  {
+   "ticker": "LLY",
+   "name": "Eli Lilly and Company",
+   "generated_at": "2026-12-18T00:59:26.920817+00:00",
+   "composite": 53.7,
+   "scores": {
+    "technical": 37,
+    "fundamental": 73,
+    "news": 50,
+    "accumulation": 75
+   },
+   "technical": {
+    "ok": true,
+    "ind": {
+     "price": 1325.0,
+     "atr": 34.993,
+     "atr_pct": 2.64,
+     "ema20": 1373.66,
+     "ema50": 1341.04,
+     "ema200": 1183.98,
+     "vwap20": 1382.82,
+     "rsi": 39.8,
+     "rel_volume": 0.93,
+     "macd_hist_pos": false,
+     "weekly_up": false,
+     "avg_volume_20": 3032570,
+     "last_bar": "2026-12-17",
+     "spark": [
+      1217.06,
+      1205.81,
+      1178.73,
+      1181.73,
+      1224.24,
+      1278.79,
+      1242.89,
+      1253.88,
+      1245.42,
+      1232.16,
+      1187.97,
+      1174.67,
+      1173.19,
+      1155.33,
+      1158.59,
+      1158.67,
+      1158.19,
+      1147.97,
+      1122.55,
+      1122.85,
+      1121.64,
+      1114.35,
+      1136.9,
+      1134.73,
+      1136.44,
+      1151.04,
+      1151.53,
+      1163.48,
+      1168.72,
+      1149.59,
+      1180.46,
+      1182.03,
+      1183.34,
+      1183.19,
+      1155.68,
+      1148.46,
+      1141.46,
+      1141.73,
+      1156.09,
+      1187.28,
+      1168.18,
+      1177.84,
+      1181.19,
+      1165.1,
+      1207.27,
+      1250.09,
+      1255.51,
+      1238.84,
+      1282.1,
+      1269.21,
+      1305.11,
+      1271.92,
+      1277.59,
+      1280.36,
+      1286.74,
+      1372.03,
+      1415.82,
+      1409.28,
+      1407.67,
+      1416.27,
+      1363.08,
+      1352.36,
+      1410.24,
+      1430.55,
+      1435.55,
+      1425.55,
+      1443.5,
+      1431.67,
+      1415.55,
+      1382.75,
+      1351.12,
+      1347.11,
+      1364.6,
+      1407.59,
+      1392.22,
+      1392.38,
+      1394.32,
+      1376.94,
+      1410.55,
+      1390.95,
+      1424.07,
+      1428.54,
+      1424.1,
+      1407.69,
+      1369.98,
+      1374.86,
+      1363.35,
+      1347.48,
+      1331.11,
+      1325.0
+     ],
+     "ret63": 0.1506,
+     "above_ema50": false,
+     "above_ema200": true,
+     "ema50_rising": true,
+     "dist_high_pct": 10.2,
+     "note_qqe": "QQE не реализован (нет утверждённой формулы)"
+    },
+    "acc": {
+     "score": 75,
+     "flat": true,
+     "vol_ratio": 1.01,
+     "low_touches": 2,
+     "range_pct": 26.2,
+     "distribution": false
+    },
+    "gaps": [
+     {
+      "date": "2026-12-04",
+      "pct": 1.81,
+      "direction": "up",
+      "kind": "breakaway",
+      "filled": true
+     }
+    ],
     "false_breakout": {
      "kind": "combo",
      "bias": "bearish"
     },
     "levels": [
      {
-      "price": 583.42,
+      "price": 997.39,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 1082.63,
       "touches": 2,
       "mirror": true
      },
      {
-      "price": 593.1,
+      "price": 1108.49,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 1133.61,
+      "touches": 4,
+      "mirror": true
+     },
+     {
+      "price": 1221.14,
       "touches": 2,
       "mirror": true
      },
      {
-      "price": 630.39,
-      "touches": 2,
-      "mirror": true
-     },
-     {
-      "price": 643.91,
-      "touches": 2,
-      "mirror": true
-     },
-     {
-      "price": 664.31,
-      "touches": 2,
-      "mirror": true
-     },
-     {
-      "price": 713.32,
+      "price": 1336.53,
       "touches": 2,
       "mirror": true
      }
     ],
     "setup": null,
-    "tech_score": 34
+    "tech_score": 37
    },
    "fundamentals": {
-    "score": 100,
+    "score": 73,
     "available": 11,
-    "passed": 11,
+    "passed": 8,
     "rows": [
      {
       "check": "Revenue growth YoY > 0",
-      "value": 0.091,
+      "value": 0.386,
       "ok": true
      },
      {
       "check": "Earnings growth YoY > 0 (прокси EPS/NetIncome)",
-      "value": 0.087,
+      "value": 0.163,
       "ok": true
      },
      {
       "check": "P/E > 5",
-      "value": 36.8381,
+      "value": 43.0055,
       "ok": true
      },
      {
       "check": "P/B > 1",
-      "value": 4.7257,
+      "value": 29.3226,
       "ok": true
      },
      {
       "check": "ROE > 10%",
-      "value": 0.1338,
+      "value": 0.8602,
       "ok": true
      },
      {
       "check": "ROA > 5%",
-      "value": 0.0519,
+      "value": 0.2106,
       "ok": true
      },
      {
       "check": "Debt/Equity < 1.0",
-      "value": 0.7536,
-      "ok": true
+      "value": 1.2292,
+      "ok": false
      },
      {
       "check": "Current Ratio > 1.5",
-      "value": 1.808,
-      "ok": true
+      "value": 1.389,
+      "ok": false
      },
      {
       "check": "Quick Ratio > 1.0",
-      "value": 1.226,
-      "ok": true
+      "value": 0.641,
+      "ok": false
      },
      {
       "check": "Free Cash Flow > 0",
-      "value": 6441625088.0,
+      "value": 9343699968.0,
       "ok": true
      },
      {
       "check": "Avg volume > min",
-      "value": 2166847.0,
+      "value": 2805847.0,
       "ok": true
      }
     ],
@@ -3129,158 +3453,153 @@
    "halal": {
     "status": "NEEDS_REVIEW",
     "calc": {
-     "industry": "diagnostics & research healthcare",
-     "debt_to_mcap": 0.16,
-     "cash_to_mcap": 0.023,
+     "industry": "drug manufacturers - general healthcare",
+     "debt_to_mcap": 0.042,
+     "cash_to_mcap": 0.004,
      "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
     },
     "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
    },
    "news": [
     {
-     "ticker": "TMO",
-     "title": "Jim Cramer Says Thermo Fisher Stock Is Going to $1,000 - 24/7 Wall St.",
-     "status": "OUTDATED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "247wallst.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGh0VzMyLXFqRkM2eTV4VllVVVJTeGRCaG11WEJfS3paZ3hMOFIxYWV5TGtGZE9xN0pubHdoREpUVlVaZ3hvWDM1NWdiY0p5VEdZU3Y4YXlkdjhkQmdHUTBLa0tldTNJMHpFdGdabkpNNS1pbEREeFNtd0R0MjhwV05vYThTZkpjbTl2Q05LS0hocDlOem1lTHRPbzM?oc=5"
-     ],
-     "published": "2026-12-03T08:00:00+00:00",
-     "latency_min": 19794.3,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "TMO",
-     "title": "Thermo Fisher Scientific Stock Price Forecast. Should You Buy TMO? - StockInvest.us",
+     "ticker": "LLY",
+     "title": "NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "stockinvest.us"
+      "stocktwits.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXZGZhbUU5Y3MwdVdFLW0tVmhBa3dMb1FyMnB2RXBfYWhtNzdra2YzUVo2Q2sxVmpRR2Nhcl9MdnZnTFVUbmxv?oc=5"
+      "https://stocktwits.com/news-articles/markets/equity/nvo-stock-advances-after-hours-on-glemway-fda-nod-intensifying-obesity-market-share-fight-with-lilly/cNddP6VRa2y?.tsrc=rss"
      ],
-     "published": "2026-12-14T08:00:00+00:00",
-     "latency_min": 3954.3,
+     "published": "2026-12-18T00:13:16+00:00",
+     "latency_min": 46.1,
      "sentiment": "neutral",
-     "high_impact": false
+     "high_impact": true
     },
     {
-     "ticker": "TMO",
-     "title": "Thermo Fisher Scientific, Inc. (TMO) Stock Price and Data - Business Insider",
+     "ticker": "LLY",
+     "title": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "businessinsider.com"
+      "fool.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kc3dMZFNNcWp5MmFieEJBMG85OFhVajJ3RWVxWlo3eGpsUGgwY29neWpseEZhQ2tUTW44VzRhUWZKd3JabmR6RFZRQmQ5Q0VVQmtYU010aFY0djUwelI0Nk9PcDlJTWM?oc=5"
+      "https://www.fool.com/investing/2026/12/17/2-weight-loss-drug-stocks-to-buy-that-arent-eli-lilly-or-novo-nordisk/?.tsrc=rss"
      ],
-     "published": "2026-12-11T09:47:10+00:00",
-     "latency_min": 8167.2,
+     "published": "2026-12-17T22:03:02+00:00",
+     "latency_min": 176.3,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
-     "ticker": "TMO",
-     "title": "Thermo Fisher Scientific Inc. stock falls Thursday, underperforms market - MarketWatch",
+     "ticker": "LLY",
+     "title": "Eli Lilly Is Trying to Disrupt Its Own Business. Here's Why That's Great News for Investors",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "marketwatch.com"
+      "fool.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYVRkZDhUOFVwaW0zWUFLNUFkRVE0ajF3d2c1b0VuQThaMGRfUXRtdUJNM1VVRlF1R2h4UG94UWZwaUZwdXJlQjFQNm1SWlFjQ2tNZldvOU1kbjZ3VmUtcEx6UWZPeTJnQnFtT3BhZ3VpZDlZeEhRdjg5eUxEbjE1SFRNQlI3VWp4SmFBeF9TTmstWFlIMllTUGFMa1lEMEptU19MVm1BSHUwZmY3Ukk5TnZnbzg5ekp3aS0tak00NHdzYzhheFNLSTVB?oc=5",
-      "https://news.google.com/rss/articles/CBMizwFBVV95cUxONi1ZMVFfblRZZ1Zmd21laWVCQWswRzFFZmhVZ1hSTUFHZmpDYWVTczdObXV1aWhtcmtSa0h0dGtBWXFXTW55SW94WkRxTlZSYWN6ZEVGTEtUVFNWZDVvUnY0UGd0VlFEN1kxWkZINDc3Y0VIakIzNmxVYWI2QzFfa2hKY0QyLXRPT05wSHNnTTBqcC1ZM0dQbHJ3SnR6UWN6RFFQV2Y2RV9vRUhBby1BN0I2R3ppeVpKMzZ0d1VTMDZxSDhpQU5oQWZhU2lnZzg?oc=5",
-      "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRVZXQ0FMdzVhRGpPWHpsMk9ucUhsWVoxbzdEaDcwSTlURUc1RzR4dnVrUDJfMC1iWlJPZndFMGx1R2ZjNy1MdXlKcHdwTXZObGszUThiaV9SMDJPVW42UnVEOXRTMTBSZEVFc2tPbmNiaS15c0ZIaGRwcmpobVI3TElDN0pEWEJLX29USi1yaTBMejRPVV9ac1ZuenhaZHpnelhqNWpTdXRFUkxMRHRfYU4zNFdPMFNoWTZRSG1JV2lYdl9TRGJhaEpR?oc=5"
+      "https://www.fool.com/investing/2026/12/17/eli-lilly-is-trying-to-disrupt-its-own-business-here-s-why-that-s-great-news-for-investors/?.tsrc=rss"
      ],
-     "published": "2026-12-10T21:33:00+00:00",
-     "latency_min": 8901.3,
+     "published": "2026-12-17T21:05:02+00:00",
+     "latency_min": 234.3,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
-     "ticker": "TMO",
-     "title": "TMO Jan 2027 680.000 call (TMO270122C00680000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "ticker": "LLY",
+     "title": "Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "ca.finance.yahoo.com"
+      "fool.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkYUpzd0Fad1FrdjhVQktrUlhvZWhNWldkblB5cTZGWW94RTM0MFFObEVpdElYaDA2ZmU5NndyVU1US181bi1YME1mNzJzQzlGekt0bHRHVFBnR0VQc21tekhSSDk?oc=5",
-      "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rOXA2cGNiSS1ocldjMzhUYXpvRkptNFJ3dG1ucWFkUldxSkVieVVkNXBuS3hPOEIyLXFpZTUyVnFNTUJ6UndOUS0weEl0QkRpX1hFRnNoQUpaWm9fZnp0bksyZHk?oc=5"
+      "https://www.fool.com/coverage/charts/2026/12/17/eli-lilly-vs-pfizer-which-pharma-giant-is-seeing-the-better-revenue-trend/?.tsrc=rss"
      ],
-     "published": "2026-12-14T01:56:38+00:00",
-     "latency_min": 4317.7,
+     "published": "2026-12-17T18:20:02+00:00",
+     "latency_min": 399.3,
      "sentiment": "neutral",
      "high_impact": false
+    },
+    {
+     "ticker": "LLY",
+     "title": "Lilly’s Foundayo secures EC approval in weight management, T2D",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "pharmaceutical-technology.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d/?.tsrc=rss"
+     ],
+     "published": "2026-12-17T16:59:10+00:00",
+     "latency_min": 480.2,
+     "sentiment": "bullish",
+     "high_impact": true
     }
    ],
-   "earnings_date": "2027-01-28",
+   "earnings_date": "2027-02-03",
    "gates_failed": [],
    "reasons": [],
    "status": "WATCHLIST",
    "six": {
-    "signal": 58,
-    "halal": 28,
-    "momentum": 73,
+    "signal": 54,
+    "halal": 52,
+    "momentum": 79,
     "entry": 10,
     "catalyst": 30,
-    "risk": 100,
-    "rank": 49.7
+    "risk": 93,
+    "rank": 48.2
    },
    "insider_buys_90d": 0
   },
   {
    "ticker": "VRTX",
    "name": "Vertex Pharmaceuticals Incorpor",
-   "generated_at": "2026-12-17T01:54:18.912174+00:00",
-   "composite": 58.2,
+   "generated_at": "2026-12-18T01:00:11.507860+00:00",
+   "composite": 54.4,
    "scores": {
-    "technical": 37,
+    "technical": 32,
     "fundamental": 91,
     "news": 50,
-    "accumulation": 75
+    "accumulation": 65
    },
    "technical": {
     "ok": true,
     "ind": {
-     "price": 519.85,
-     "atr": 16.727,
-     "atr_pct": 3.22,
-     "ema20": 533.22,
-     "ema50": 530.38,
-     "ema200": 499.95,
-     "vwap20": 532.67,
-     "rsi": 44.4,
-     "rel_volume": 1.09,
+     "price": 528.35,
+     "atr": 16.495,
+     "atr_pct": 3.12,
+     "ema20": 531.35,
+     "ema50": 529.79,
+     "ema200": 500.26,
+     "vwap20": 531.32,
+     "rsi": 48.5,
+     "rel_volume": 0.86,
      "macd_hist_pos": false,
      "weekly_up": false,
-     "avg_volume_20": 1393635,
-     "last_bar": "2026-12-15",
+     "avg_volume_20": 1379884,
+     "last_bar": "2026-12-17",
      "spark": [
-      523.91,
-      529.65,
       525.73,
       516.44,
       505.75,
@@ -3368,28 +3687,27 @@
       524.58,
       521.38,
       529.5,
-      519.85
+      519.85,
+      516.94,
+      528.35
      ],
-     "ret63": 0.0128,
+     "ret63": 0.0394,
      "above_ema50": false,
      "above_ema200": true,
-     "ema50_rising": true,
-     "dist_high_pct": 9.1,
+     "ema50_rising": false,
+     "dist_high_pct": 7.6,
      "note_qqe": "QQE не реализован (нет утверждённой формулы)"
     },
     "acc": {
-     "score": 75,
+     "score": 65,
      "flat": true,
-     "vol_ratio": 0.96,
+     "vol_ratio": 0.91,
      "low_touches": 2,
      "range_pct": 16.6,
      "distribution": false
     },
     "gaps": [],
-    "false_breakout": {
-     "kind": "wick",
-     "bias": "bearish"
-    },
+    "false_breakout": null,
     "levels": [
      {
       "price": 426.26,
@@ -3402,8 +3720,8 @@
       "mirror": true
      },
      {
-      "price": 466.14,
-      "touches": 4,
+      "price": 466.7,
+      "touches": 3,
       "mirror": true
      },
      {
@@ -3438,7 +3756,7 @@
      }
     ],
     "setup": null,
-    "tech_score": 37
+    "tech_score": 32
    },
    "fundamentals": {
     "score": 91,
@@ -3457,12 +3775,12 @@
      },
      {
       "check": "P/E > 5",
-      "value": 33.6331,
+      "value": 34.3754,
       "ok": true
      },
      {
       "check": "P/B > 1",
-      "value": 6.2684,
+      "value": 6.4067,
       "ok": true
      },
      {
@@ -3497,7 +3815,7 @@
      },
      {
       "check": "Avg volume > min",
-      "value": 1376896.0,
+      "value": 1383925.0,
       "ok": true
      }
     ],
@@ -3508,8 +3826,8 @@
     "status": "NEEDS_REVIEW",
     "calc": {
      "industry": "biotechnology healthcare",
-     "debt_to_mcap": 0.049,
-     "cash_to_mcap": 0.048,
+     "debt_to_mcap": 0.048,
+     "cash_to_mcap": 0.047,
      "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
     },
     "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
@@ -3517,7 +3835,65 @@
    "news": [
     {
      "ticker": "VRTX",
-     "title": "Vertex Pharmaceuticals (VRTX) Stock May Be A Bargain After FDA Review Delay - Yahoo Finance",
+     "title": "Bristol Myers Squibb vs. Vertex Pharmaceuticals: Which Healthcare Stock Is a Better Buy for 2027?",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "fool.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.fool.com/coverage/better-buy/2026/12/16/bristol-myers-squibb-vs-vertex-pharmaceuticals-which-healthcare-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "https://www.fool.com/coverage/better-buy/2026/12/08/moderna-vs-vertex-pharmaceuticals-which-pharmaceutical-stock-is-a-better-buy-for-2027/?.tsrc=rss"
+     ],
+     "published": "2026-12-16T15:20:01+00:00",
+     "latency_min": 2019.9,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "VRTX",
+     "title": "Vertex to Present at the J.P. Morgan 2027 Healthcare Conference on January 11",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "finance.yahoo.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://finance.yahoo.com/healthcare/articles/vertex-present-j-p-morgan-210000282.html?.tsrc=rss"
+     ],
+     "published": "2026-12-14T21:00:00+00:00",
+     "latency_min": 4559.9,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "VRTX",
+     "title": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "biopharmadive.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.biopharmadive.com/news/niroda-pain-sodium-ion-channels-clive-meanwell/876987/?.tsrc=rss"
+     ],
+     "published": "2026-12-11T11:30:00+00:00",
+     "latency_min": 9449.9,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "VRTX",
+     "title": "Is Extended FDA Review Altering The Investment Case For Vertex Stock?",
      "status": "OUTDATED",
      "red_flags": [
       "нет источника уровня 1-2"
@@ -3527,93 +3903,29 @@
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMipAFBVV95cUxQazA5OTJISXpyLUdDc2p5ZDlpX0FwQmJTQUx1UDlwdW9td2xQQlBNbFd6eG5idVNmLUlCdXZzUkw0SlNfQjRPOWdBTDhFZEJZRUFsSHhFckxDeXJJd2dTQm9XRk12WjhyMHZhNng5TlpLcm5SNXltMEY2NTFSdE0tSmNtV21SZmJtMy05aUtEZkdtMVRNNnNXenlTU3FmUF9CNWhqYQ?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/extended-fda-review-altering-investment-131441860.html?.tsrc=rss"
      ],
-     "published": "2026-12-01T08:00:00+00:00",
-     "latency_min": 22674.3,
+     "published": "2026-12-09T13:14:41+00:00",
+     "latency_min": 12225.3,
      "sentiment": "neutral",
      "high_impact": true
     },
     {
      "ticker": "VRTX",
-     "title": "Vertex Pharmaceuticals Stock Price Forecast. Should You Buy VRTX? - StockInvest.us",
-     "status": "UNCONFIRMED",
+     "title": "Is Vertex Stock Increasing Your Market Risk?",
+     "status": "OUTDATED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "stockinvest.us"
+      "trefis.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ybTY3SDhaa0FLWkRfVEdjSzlZZlo1MkRnTzhzYlo3YlBiYlZwZFVxbUVFRndBU29pOEVRajBvV3pNVjQ2cHJyag?oc=5"
+      "https://www.trefis.com/stock/vrtx/articles/632412/is-vertex-stock-increasing-your-market-risk/2026-12-09?.tsrc=rss"
      ],
-     "published": "2026-12-11T22:18:53+00:00",
-     "latency_min": 7415.4,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "VRTX",
-     "title": "Vertex Pharmaceuticals (NASDAQ:VRTX) Sets Up for Breakout With Strong Technical Ratings - ChartMill",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "chartmill.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYnlkN3U5em81MHlCX0lTaWJJZDdOMjFGbXYxeUpFRmRqb0dXVG5FMWhjSjJmR1VtZVJYWExtdjZkeHMzbmhKbVZqX1JCUUJhWU53VmdnZ2hLS2hZZnBLMEZwa0hOZXFCVmlZT29jd3djSVhkOVVLN2VXb2YxMDRsR0p0SS1GSG82cVMxck9rUnV1NDVGdkg2cWRaSGJWTDdhQnhPS0IwUm1YTms1T3Zid3NoTWZ4Z1RiQzRSQzFMdHBRMTU4S2RwMEZvMmpSd1FEdmc?oc=5"
-     ],
-     "published": "2026-12-15T09:10:39+00:00",
-     "latency_min": 2443.7,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "VRTX",
-     "title": "VRTX Dec 2026 545.000 call (VRTX261211C00545000) stock historical prices and data - Yahoo Finance UK",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "ca.finance.yahoo.com",
-      "uk.finance.yahoo.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMicEFVX3lxTE5odmxNYTlJdm9TbkFyODVkc1k5THVqN2R2ekFRdG5hTi1IX3BzMHE2endvdV9fSW1iU0N0RXREbWhJVWNkbURuMUd0MFV1ci10WkF4OXhiREZhSTBLb2wyWGZNX0hEbm80UTVLZVZCdVc?oc=5",
-      "https://news.google.com/rss/articles/CBMicEFVX3lxTE55ZDkyOE84aXBCX2NjTXFjUTJHNUFEVjhsOHF2NXplYXRzdTRob0ZQcXY3dHdaN0RKS0xWZi1OeFNTby1ZanluOVVRX3ZOeHJ0VkhYcjV1UWxhNnF3YWxqQWlHZW9qMDkwQVpFUGZzLXA?oc=5",
-      "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JaHkweXVhbXdNOEM2WWRCaU1odnZjcTdXMjlQTGpfTlR0NmFKX0RtTV9nTmxSNkVvUUdTVG1fLThSUEZyQkMyVmhLWk9wMnRzMmNXMjc5a0YtLXp5eHR1RmlDeGgyV1I1RkVueFptYmo?oc=5"
-     ],
-     "published": "2026-12-16T13:10:14+00:00",
-     "latency_min": 764.1,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "VRTX",
-     "title": "VRTX Apr 2027 510.000 put (VRTX270416P00510000) stock historical prices and data - Yahoo Finance Singapore",
-     "status": "CORROBORATED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "ca.finance.yahoo.com",
-      "sg.finance.yahoo.com",
-      "uk.finance.yahoo.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xWjBEMC1rLWlhNE93aFpWRkdJb0xTMzc5cVhKa3dXdUFZVUFEZkIzd181bmM1bUlFUmRfUzF4QTA3aEFIb0JmQm1kZ1Q3VFVBQ1doYTlmNXBkNWtiUE9BckowTkc5aVVPbTVxZU9KOVM?oc=5",
-      "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pZDFZYkdyTGRLVk9FOGVMQ3hVT1d0dHFqcFJYYmctOGVtMDVDcTlMUEJfOWwwd0tIVTJkLVFPNzIzV1pWVEZ6elhRT1pvdWJLTlIyOHhiRUpHdmQ2MkhvM3FyYU5NX1doZlpxSFFRWEU?oc=5",
-      "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EMTMwOVdOaXR0c0FpR2M4bzFFRVl5ZE5ETFBLbjYxaTV5U2ZHSWJqOW9oQzdzdkVESktWcHhPVjdsMUM1TjlFZG9CTmpWZk1GQmlNa0lvLWVmYVhLajZSNnFZZm1oR09DUkVWbzExUXM?oc=5"
-     ],
-     "published": "2026-12-16T12:13:30+00:00",
-     "latency_min": 820.8,
+     "published": "2026-12-09T12:18:04+00:00",
+     "latency_min": 12281.9,
      "sentiment": "neutral",
      "high_impact": false
     }
@@ -3623,201 +3935,212 @@
    "reasons": [],
    "status": "WATCHLIST",
    "six": {
-    "signal": 58,
+    "signal": 54,
     "halal": 50,
-    "momentum": 71,
+    "momentum": 60,
     "entry": 10,
     "catalyst": 30,
     "risk": 98,
-    "rank": 49.2
+    "rank": 45.9
    },
    "insider_buys_90d": 0
   },
   {
-   "ticker": "COST",
-   "name": "Costco Wholesale Corporation",
-   "generated_at": "2026-12-17T01:54:52.889713+00:00",
-   "composite": 50.6,
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "generated_at": "2026-12-18T00:59:35.050999+00:00",
+   "composite": 52.1,
    "scores": {
-    "technical": 30,
+    "technical": 32,
     "fundamental": 82,
     "news": 50,
-    "accumulation": 61
+    "accumulation": 65
    },
    "technical": {
     "ok": true,
     "ind": {
-     "price": 1011.81,
-     "atr": 19.282,
-     "atr_pct": 1.91,
-     "ema20": 1061.15,
-     "ema50": 1026.92,
-     "ema200": 964.68,
-     "vwap20": 1076.53,
-     "rsi": 36.1,
-     "rel_volume": 0.77,
+     "price": 328.73,
+     "atr": 7.046,
+     "atr_pct": 2.14,
+     "ema20": 341.93,
+     "ema50": 342.1,
+     "ema200": 315.14,
+     "vwap20": 344.79,
+     "rsi": 35.2,
+     "rel_volume": 1.44,
      "macd_hist_pos": false,
      "weekly_up": false,
-     "avg_volume_20": 2537845,
-     "last_bar": "2026-12-15",
+     "avg_volume_20": 44152140,
+     "last_bar": "2026-12-17",
      "spark": [
-      925.35,
-      917.16,
-      922.27,
-      934.19,
-      933.46,
-      926.08,
-      933.7,
-      929.47,
-      906.66,
-      920.48,
-      943.46,
-      932.4,
-      928.62,
-      907.78,
-      918.28,
-      916.74,
-      912.93,
-      901.78,
-      898.8,
-      889.4,
-      884.0,
-      876.64,
-      876.43,
-      878.75,
-      892.48,
-      875.43,
-      868.04,
-      868.22,
-      869.56,
-      872.64,
-      873.54,
-      878.68,
-      870.7,
-      896.23,
-      896.38,
-      898.0,
-      884.16,
-      888.63,
-      894.17,
-      896.96,
-      908.77,
-      915.15,
-      920.66,
-      919.69,
-      931.85,
-      927.17,
-      953.76,
-      949.88,
-      960.66,
-      966.9,
-      966.0,
-      969.6,
-      988.93,
-      974.46,
-      976.25,
-      963.6,
-      954.47,
-      967.43,
-      984.62,
-      1012.12,
-      991.41,
-      1017.88,
-      1036.47,
-      1024.77,
-      1037.05,
-      1037.01,
-      1057.89,
-      1062.37,
-      1075.98,
-      1083.31,
-      1079.75,
-      1066.66,
-      1063.94,
-      1072.03,
-      1067.91,
-      1091.71,
-      1086.81,
-      1097.81,
-      1079.73,
-      1077.06,
-      1090.29,
-      1095.26,
-      1105.04,
-      1096.73,
-      1085.86,
-      1081.25,
-      1066.32,
-      1048.88,
-      1036.56,
-      1011.81
+      302.02,
+      305.03,
+      305.7,
+      305.36,
+      309.79,
+      316.59,
+      311.06,
+      309.12,
+      310.1,
+      309.66,
+      313.21,
+      314.34,
+      319.46,
+      316.61,
+      324.88,
+      324.71,
+      327.96,
+      319.73,
+      315.98,
+      315.1,
+      326.32,
+      332.02,
+      332.83,
+      331.09,
+      332.16,
+      336.74,
+      335.87,
+      338.72,
+      339.49,
+      336.76,
+      335.66,
+      340.81,
+      338.14,
+      329.15,
+      332.77,
+      330.07,
+      333.44,
+      332.64,
+      333.38,
+      336.41,
+      340.16,
+      336.38,
+      340.71,
+      341.01,
+      342.7,
+      341.74,
+      343.2,
+      342.68,
+      339.24,
+      343.73,
+      347.96,
+      347.47,
+      343.65,
+      346.84,
+      343.57,
+      348.65,
+      344.37,
+      338.06,
+      331.65,
+      349.24,
+      343.91,
+      342.11,
+      350.42,
+      348.25,
+      355.36,
+      354.88,
+      356.27,
+      352.78,
+      351.91,
+      352.45,
+      349.21,
+      342.56,
+      349.08,
+      354.07,
+      355.58,
+      358.54,
+      354.0,
+      351.19,
+      350.95,
+      346.85,
+      345.87,
+      349.46,
+      354.05,
+      352.27,
+      341.43,
+      338.65,
+      332.67,
+      327.68,
+      326.57,
+      328.73
      ],
-     "ret63": 0.1656,
+     "ret63": -0.0213,
      "above_ema50": false,
      "above_ema200": true,
-     "ema50_rising": true,
-     "dist_high_pct": 9.5,
+     "ema50_rising": false,
+     "dist_high_pct": 8.9,
      "note_qqe": "QQE не реализован (нет утверждённой формулы)"
     },
     "acc": {
-     "score": 61,
-     "flat": false,
-     "vol_ratio": 1.32,
+     "score": 65,
+     "flat": true,
+     "vol_ratio": 0.76,
      "low_touches": 2,
-     "range_pct": 26.1,
+     "range_pct": 11.0,
      "distribution": false
     },
     "gaps": [
      {
-      "date": "2026-12-04",
-      "pct": 1.34,
-      "direction": "up",
+      "date": "2026-12-10",
+      "pct": -1.16,
+      "direction": "down",
       "kind": "breakaway",
-      "filled": true
-     },
-     {
-      "date": "2026-12-07",
-      "pct": 1.17,
-      "direction": "up",
-      "kind": "breakaway",
-      "filled": true
+      "filled": false
      }
     ],
-    "false_breakout": null,
+    "false_breakout": {
+     "kind": "bear_trap",
+     "bias": "bullish"
+    },
     "levels": [
      {
-      "price": 884.35,
+      "price": 255.32,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 275.2,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 300.6,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 318.59,
+      "touches": 3,
+      "mirror": true
+     },
+     {
+      "price": 325.32,
       "touches": 2,
       "mirror": true
      },
      {
-      "price": 904.11,
-      "touches": 5,
+      "price": 337.82,
+      "touches": 3,
       "mirror": true
      },
      {
-      "price": 936.39,
-      "touches": 7,
+      "price": 345.66,
+      "touches": 3,
       "mirror": true
      },
      {
-      "price": 956.63,
-      "touches": 7,
-      "mirror": true
-     },
-     {
-      "price": 993.6,
-      "touches": 5,
-      "mirror": true
-     },
-     {
-      "price": 1058.41,
+      "price": 353.08,
       "touches": 2,
       "mirror": true
+     },
+     {
+      "price": 360.16,
+      "touches": 2,
+      "mirror": false
      }
     ],
     "setup": null,
-    "tech_score": 30
+    "tech_score": 32
    },
    "fundamentals": {
     "score": 82,
@@ -3826,57 +4149,57 @@
     "rows": [
      {
       "check": "Revenue growth YoY > 0",
-      "value": 0.126,
+      "value": 0.117,
       "ok": true
      },
      {
       "check": "Earnings growth YoY > 0 (прокси EPS/NetIncome)",
-      "value": 0.258,
+      "value": 0.141,
       "ok": true
      },
      {
       "check": "P/E > 5",
-      "value": 48.8203,
+      "value": 36.6069,
       "ok": true
      },
      {
       "check": "P/B > 1",
-      "value": 12.5479,
+      "value": 42.6203,
       "ok": true
      },
      {
       "check": "ROE > 10%",
-      "value": 0.3596,
+      "value": 1.4226,
       "ok": true
      },
      {
       "check": "ROA > 5%",
-      "value": 0.0841,
+      "value": 0.2587,
       "ok": true
      },
      {
       "check": "Debt/Equity < 1.0",
-      "value": 0.3562,
+      "value": 0.8429,
       "ok": true
      },
      {
       "check": "Current Ratio > 1.5",
-      "value": 0.831,
+      "value": 1.023,
       "ok": false
      },
      {
       "check": "Quick Ratio > 1.0",
-      "value": 0.433,
+      "value": 0.827,
       "ok": false
      },
      {
       "check": "Free Cash Flow > 0",
-      "value": 19901624320.0,
+      "value": 105658376192.0,
       "ok": true
      },
      {
       "check": "Avg volume > min",
-      "value": 2434487.0,
+      "value": 43075260.0,
       "ok": true
      }
     ],
@@ -3886,17 +4209,36 @@
    "halal": {
     "status": "NEEDS_REVIEW",
     "calc": {
-     "industry": "discount stores consumer defensive",
-     "debt_to_mcap": 0.019,
-     "cash_to_mcap": 0.052,
+     "industry": "consumer electronics technology",
+     "debt_to_mcap": 0.02,
+     "cash_to_mcap": 0.012,
      "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
     },
     "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
    },
    "news": [
     {
-     "ticker": "COST",
-     "title": "Costco (COST) Stock Looks Overvalued Following Its 101% Run - Yahoo Finance",
+     "ticker": "AAPL",
+     "title": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "247wallst.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/?.tsrc=rss"
+     ],
+     "published": "2026-12-18T00:07:50+00:00",
+     "latency_min": 51.6,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "AAPL",
+     "title": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
@@ -3906,113 +4248,90 @@
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdXFHYmRSUUF6aVFhemg1ckY1cG1sQ19EMHlESXQwOExFLVllb1lXbjVGejRtTDRIaUhzUHR6REVFZHpaWTZVbER4dHNiWkl1dzhDX2FnZ1RRX0NuNHA2MVJFUnB1Y2xxSlZrbHk3THloOVJpby1OQUs4SmVlZWNXNEpjSzVfMmg3eFMxbjZ6Z0hBSDM3R2lDN3dTdjVwMW9x?oc=5",
-      "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-looks-overvalued-191232170.html?.tsrc=rss"
+      "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-apple-aapl-8-231925046.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T19:12:32+00:00",
-     "latency_min": 402.1,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "COST",
-     "title": "How Investors Should Play Costco Stock After Its Q1 Earnings Report - Nasdaq",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "finance.yahoo.com",
-      "nasdaq.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTNsZENHVXJkTG9pdjdYUmdMeVV3Rmg4UmdRelU4MndSZVBPRFk4eWlUdGtfMHppVEFoZnQwS0FDX3V4SlFZTU9BUmlKOHJDUUdReW9UY3dnMlo5Y1lmYWNobVU2OS1FRDhUWXJjUkRJZkVONTRzdHZqZDNkS2l2QW1vQnNmZ2N6Zm5Pb25yeGtLbDhUOXVKQlJJSW5aX3lL?oc=5",
-      "https://finance.yahoo.com/markets/stocks/articles/investors-play-costco-stock-q1-151400957.html?.tsrc=rss"
-     ],
-     "published": "2026-12-16T15:14:00+00:00",
-     "latency_min": 640.6,
+     "published": "2026-12-17T23:19:25+00:00",
+     "latency_min": 100.0,
      "sentiment": "neutral",
      "high_impact": true
     },
     {
-     "ticker": "COST",
-     "title": "What Would More Data Center Delays Cost Cerebras Stock? - Trefis",
+     "ticker": "AAPL",
+     "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "trefis.com"
+      "fool.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNE1ZYXh2SkFyeEJmcXpfZ0FYb2Zmc0JOaXV4cnFYVjE1aDBGUDQ0Umd0cnV1Q1N6Z3gtRFpRYjFWSndnb29XUEV5V2sxSFF0ZXlLaVlXTU1lMmZkRnI2UElmR0V6SGFUUFpQRnVtSVRhOER2VklvOXd5QUZnTU5HSGFOVWJDeXlja2V6WjBCMkkzLU92ZTVkVlAtTnZxWHZVOXpfT2FjLUNPWmttMmtCX3B3S1Mwdw?oc=5"
+      "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/?.tsrc=rss"
      ],
-     "published": "2026-12-16T12:09:16+00:00",
-     "latency_min": 825.4,
+     "published": "2026-12-17T23:07:28+00:00",
+     "latency_min": 112.0,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
-     "ticker": "COST",
-     "title": "Copart: Lower Cost Per Unit And Unit Growth Should Be Visible In Q1 - Seeking Alpha",
+     "ticker": "AAPL",
+     "title": "Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition.",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "seekingalpha.com"
+      "finance.yahoo.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd1lhYmlLOXgxYW9DVUQydDI4RWxLZlJDQW92WVBPMkl6RkdGNC1KVzNacTY1VFRFUTlnRV9wZjRPUTZ6LTFMY2lQb21iX3MwMmJJQ0E0Z0dXNFNCbENjWmJJZUR5dDAyZGF6R2Z4cGltMlM2VzJ2Ti1QaHlvWVY5bzNYVUNOTmlrR1R4T2tJcHBId2h3RE5hNWl5Q015UUJ3UlJQR084NmZkNHM?oc=5"
+      "https://finance.yahoo.com/m/fc695bb3-e466-34d9-9280-8a45197801cf/buffett%E2%80%99s-death-brings-change.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T08:39:18+00:00",
-     "latency_min": 1035.3,
-     "sentiment": "bullish",
+     "published": "2026-12-17T22:57:00+00:00",
+     "latency_min": 122.5,
+     "sentiment": "neutral",
      "high_impact": false
     },
     {
-     "ticker": "COST",
-     "title": "Costco Is Outlining a New Growth Plan. What That Means for COST Stock Investors Here. - Barchart.com",
+     "ticker": "AAPL",
+     "title": "CNBC’s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "barchart.com"
+      "247wallst.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZzVyckkwUzdaUFF1eDUxOHpEY0wyRllrdHNIakZZQkJIWF9DT3c3eGVpXzNRRDFlWFhCZndTTHlnZWVDbEdTdDlxX3dSWnZPS2Q2a3JCVlJIY2Z4OG5XdmtnTDVPbDI5WC12UGF2MEltYy1JaU4zU1cyVzBBSzdlNkV6Y0lJcDlTUUpJXzF4WEhOMm1PNVJkWnVUejltQ1N1UWptZExyWDg2R1N1cWNIMG9ubVJ6eDg0cGdwUFhyZlczMUlpUVE?oc=5",
-      "https://www.barchart.com/story/news/9297918/costco-is-outlining-a-new-growth-plan-what-that-means-for-cost-stock-investors-here?.tsrc=rss"
+      "https://247wallst.com/investing/2026/12/17/cnbcs-joe-terranova-says-the-best-investors-can-hope-for-right-now-is-market-stabilization/?.tsrc=rss"
      ],
-     "published": "2026-12-15T20:46:00+00:00",
-     "latency_min": 1748.6,
-     "sentiment": "bullish",
+     "published": "2026-12-17T22:07:56+00:00",
+     "latency_min": 171.5,
+     "sentiment": "neutral",
      "high_impact": false
     }
    ],
-   "earnings_date": "2027-03-04",
+   "earnings_date": "2027-01-28",
    "gates_failed": [],
    "reasons": [],
    "status": "WATCHLIST",
    "six": {
-    "signal": 51,
-    "halal": 50,
-    "momentum": 77,
+    "signal": 52,
+    "halal": 56,
+    "momentum": 59,
     "entry": 10,
     "catalyst": 30,
     "risk": 96,
-    "rank": 47.1
+    "rank": 44.8
    },
    "insider_buys_90d": 0
   },
   {
    "ticker": "HD",
    "name": "Home Depot, Inc. (The)",
-   "generated_at": "2026-12-17T01:55:03.874185+00:00",
+   "generated_at": "2026-12-18T01:00:21.897898+00:00",
    "composite": 48.2,
    "scores": {
     "technical": 30,
@@ -4023,22 +4342,20 @@
    "technical": {
     "ok": true,
     "ind": {
-     "price": 330.34,
-     "atr": 8.257,
-     "atr_pct": 2.5,
-     "ema20": 344.85,
-     "ema50": 335.98,
-     "ema200": 331.38,
-     "vwap20": 346.85,
-     "rsi": 38.6,
-     "rel_volume": 0.79,
+     "price": 330.11,
+     "atr": 7.968,
+     "atr_pct": 2.41,
+     "ema20": 342.04,
+     "ema50": 335.47,
+     "ema200": 331.25,
+     "vwap20": 346.01,
+     "rsi": 39.2,
+     "rel_volume": 0.8,
      "macd_hist_pos": false,
      "weekly_up": false,
-     "avg_volume_20": 4826185,
-     "last_bar": "2026-12-15",
+     "avg_volume_20": 4768247,
+     "last_bar": "2026-12-17",
      "spark": [
-      345.94,
-      349.59,
       338.69,
       336.98,
       334.18,
@@ -4126,9 +4443,11 @@
       345.15,
       346.02,
       339.63,
-      330.34
+      330.34,
+      328.54,
+      330.11
      ],
-     "ret63": 0.0993,
+     "ret63": 0.1077,
      "above_ema50": false,
      "above_ema200": false,
      "ema50_rising": true,
@@ -4138,13 +4457,16 @@
     "acc": {
      "score": 60,
      "flat": true,
-     "vol_ratio": 0.93,
+     "vol_ratio": 0.98,
      "low_touches": 1,
-     "range_pct": 27.2,
+     "range_pct": 27.1,
      "distribution": false
     },
     "gaps": [],
-    "false_breakout": null,
+    "false_breakout": {
+     "kind": "bear_trap",
+     "bias": "bullish"
+    },
     "levels": [
      {
       "price": 316.45,
@@ -4192,12 +4514,12 @@
      },
      {
       "check": "P/E > 5",
-      "value": 23.0554,
+      "value": 22.9243,
       "ok": true
      },
      {
       "check": "P/B > 1",
-      "value": 18.0815,
+      "value": 18.1679,
       "ok": true
      },
      {
@@ -4232,7 +4554,7 @@
      },
      {
       "check": "Avg volume > min",
-      "value": 5040522.0,
+      "value": 5094884.0,
       "ok": true
      }
     ],
@@ -4243,7 +4565,7 @@
     "status": "NEEDS_REVIEW",
     "calc": {
      "industry": "home improvement retail consumer cyclical",
-     "debt_to_mcap": 0.189,
+     "debt_to_mcap": 0.188,
      "cash_to_mcap": 0.006,
      "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
     },
@@ -4252,27 +4574,85 @@
    "news": [
     {
      "ticker": "HD",
-     "title": "Home Depot Stock Price Forecast. Should You Buy HD? - StockInvest.us",
+     "title": "Home Depot vs. Target: Which Retail Giant Show the Superior Revenue Trend?",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "stockinvest.us"
+      "fool.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiRkFVX3lxTE92SnNwTDRiaFB6T01Rb3lRTlFTaDViRDhzUDlQak5Ma2FWbTctX21IUGc0X1VNdkRkT2JWWEswZENaaVVYcFE?oc=5"
+      "https://www.fool.com/coverage/charts/2026/12/17/home-depot-vs-target-which-retail-giant-show-the-superior-revenue-trend/?.tsrc=rss"
      ],
-     "published": "2026-12-14T08:00:00+00:00",
-     "latency_min": 3954.9,
+     "published": "2026-12-17T21:11:56+00:00",
+     "latency_min": 228.3,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "HD",
-     "title": "Home Depot (HD) Stock Looks Fully Valued On Future Cash Flow - Yahoo Finance",
-     "status": "OUTDATED",
+     "title": "Home Depot or Johnson & Johnson: Only One Gets My Dividend Dollars for the Next 20 Years",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "tikr.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.tikr.com/blog/home-depot-or-johnson-johnson-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261217-f5v55rqp&.tsrc=rss",
+      "https://www.tikr.com/blog/home-depot-or-tc-energy-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261214-c59xm8gx&.tsrc=rss"
+     ],
+     "published": "2026-12-17T20:21:13+00:00",
+     "latency_min": 279.0,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "HD",
+     "title": "Amazon.com vs. Home Depot: Which Stock Is a Better Buy for 2027?",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "fool.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.fool.com/coverage/better-buy/2026/12/17/amazoncom-vs-home-depot-which-stock-is-a-better-buy-for-2027/?.tsrc=rss"
+     ],
+     "published": "2026-12-17T18:49:51+00:00",
+     "latency_min": 370.3,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "HD",
+     "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "retaildive.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/?.tsrc=rss"
+     ],
+     "published": "2026-12-17T17:13:00+00:00",
+     "latency_min": 467.2,
+     "sentiment": "neutral",
+     "high_impact": false
+    },
+    {
+     "ticker": "HD",
+     "title": "Gix: Deliverz.AI Reports 9,000+ Robotic Deliveries at Sheba Medical Center, Wins The 2026 Supply Chainer Award",
+     "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
@@ -4281,70 +4661,11 @@
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZWJmZE5iemJlaG1rd2lmYXJnWE13VEVaVFJ1TEdmLTFNcExGeF9sRFJOcHAzdGtwUmkxNGlQMGxhNEtRY2VMWURjWkhwbnRNVWJDUjhfdllZcGNNVElKdGNpa0pRcUdwbGQ3dHlyODRueFlzMUJJa1g2WGQ4QzVqajVTVHItVzJSLUF0OFR2bTR6c1ZG?oc=5"
+      "https://finance.yahoo.com/healthcare/articles/gix-deliverz-ai-reports-9-125500254.html?.tsrc=rss"
      ],
-     "published": "2026-11-25T08:00:00+00:00",
-     "latency_min": 31314.9,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "HD",
-     "title": "Home Depot(HD) Stock Options Chain | Quotes & News - Moomoo",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "moomoo.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOQV8xcHV1eWtWUXRBeVZlUFQ3bjdaWTdMblhoRU45UjNoamEzeUlUN1JGMG82UnJmTmhzTlNCX0IwT3JJUkdpRzNpN0l4cGpOX0YzcjRnTk9xMHlBSnA0OFBHalpvZjNlRGpKSTJISE5QYlZXbHloSFR5WkNId3VvRTRSaVRxWDlKRnA5X2xTSkUyS3hjMUdSR2FBMjF2V1JLZUhYdTNiUFc2R3JSNWdWSTBZTkhUR09kbXNSTHo0WWJhekIteTlEbmd4SS11aXdEZGFTS0x6MUNBakRzNXFNdUJoZFZrWVYxZmhwN3FBSDk4OHVJTm4tYVVDbGVrOTBCN1UzMERGWWhlZjNMWXBFQklJS3Jrd3JXakdGZDBBVHFjeGhRdllSSnFOREdzRDZndFlsanJCb0lkZVVnblN4QnU0elR3Q3k0YnlnZi1RSzNWQUgteEZPU0JhZm5iRW01U3V2aS1pX0JLRl9xQVRsbVJn?oc=5",
-      "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sbGRfQWlMaF9MMC1MSDNFMXhicWFHY0dFOUtzSDZNRDJuNHVYLWhQb0JxY3I5ZlZfMHZwcmtEZ0ZqWmhlU2RKOUJjcXNGMnZzQVdWVUtKLWVRQy1TNXc?oc=5",
-      "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fdVl3S084eXE3bGxCWDhqTmluMHRFNlFxYUJoY1lNRVZ0Ukw1S3VkaDVBQWgwYW01VS10bU5KYUs5dWdYZWtDRU1OMHNiOGhRTl83UWZlQU5JRnFzeGc?oc=5"
-     ],
-     "published": "2026-12-14T19:12:00+00:00",
-     "latency_min": 3282.9,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "HD",
-     "title": "Jim Cramer Just Sold Home Depot Stock at a 12% Loss - 24/7 Wall St.",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "247wallst.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMimgFBVV95cUxONjJabmgtNW93SVlWUDJVN2s5NGNNRl9ZSnVtTzZVcTM5UEV6Q0VFZzZXelhUam5KcDEwMnA0QmQ1ampjU0hnZFA0MkxlVnc0aGg4MHNueTVKS2ZpU1ZyM1hYdHRKYS1GWjhtdnFPNDJXSGhYcHdra01FcUo1OXVZWFVIVGVCeHhpTEh5VTJMWWVFQ05oeS1TbUhR?oc=5"
-     ],
-     "published": "2026-12-12T14:37:00+00:00",
-     "latency_min": 6437.9,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "HD",
-     "title": "Home Depot (HD) Stock Is a Falling Knife—When Should We Catch It? - Cabot Wealth Network",
-     "status": "OUTDATED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "cabotwealth.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeWdOZjhiRHpTbkhtS0dDMVRPQzVtMU1EQVVaTlBRRHVoZ09IcnBucXZpdGtKQno4QklMOGZfZlZmSEhPV2hyQU5lZldkZEl1RG81VFBzaEh6V0VaTEJQUGJla3J3QmhaLXR4NjhZQ1BFS2RBaVZIcm1pcXlvcnFzazNnSWxEME0?oc=5"
-     ],
-     "published": "2026-10-02T07:00:00+00:00",
-     "latency_min": 109134.9,
-     "sentiment": "neutral",
+     "published": "2026-12-17T12:55:00+00:00",
+     "latency_min": 725.2,
+     "sentiment": "bullish",
      "high_impact": false
     }
    ],
@@ -4355,18 +4676,18 @@
    "six": {
     "signal": 48,
     "halal": 22,
-    "momentum": 64,
+    "momentum": 62,
     "entry": 10,
     "catalyst": 30,
     "risk": 78,
-    "rank": 42.1
+    "rank": 41.8
    },
    "insider_buys_90d": 0
   },
   {
    "ticker": "NKE",
    "name": "Nike, Inc.",
-   "generated_at": "2026-12-17T01:54:36.926991+00:00",
+   "generated_at": "2026-12-18T00:59:56.610084+00:00",
    "composite": 52.1,
    "scores": {
     "technical": 32,
@@ -4377,22 +4698,20 @@
    "technical": {
     "ok": true,
     "ind": {
-     "price": 33.8,
-     "atr": 1.272,
-     "atr_pct": 3.76,
-     "ema20": 35.13,
-     "ema50": 36.03,
-     "ema200": 42.09,
-     "vwap20": 35.08,
-     "rsi": 41.7,
-     "rel_volume": 0.92,
+     "price": 34.01,
+     "atr": 1.185,
+     "atr_pct": 3.48,
+     "ema20": 34.89,
+     "ema50": 35.86,
+     "ema200": 41.92,
+     "vwap20": 34.64,
+     "rsi": 43.4,
+     "rel_volume": 1.65,
      "macd_hist_pos": false,
      "weekly_up": false,
-     "avg_volume_20": 25841780,
-     "last_bar": "2026-12-15",
+     "avg_volume_20": 24491723,
+     "last_bar": "2026-12-17",
      "spark": [
-      41.2,
-      40.42,
       39.63,
       40.34,
       39.85,
@@ -4480,32 +4799,26 @@
       34.09,
       34.16,
       34.52,
-      33.8
+      33.8,
+      33.59,
+      34.01
      ],
-     "ret63": -0.0445,
+     "ret63": -0.0313,
      "above_ema50": false,
      "above_ema200": false,
      "ema50_rising": false,
-     "dist_high_pct": 48.8,
+     "dist_high_pct": 48.4,
      "note_qqe": "QQE не реализован (нет утверждённой формулы)"
     },
     "acc": {
      "score": 65,
      "flat": true,
-     "vol_ratio": 0.74,
+     "vol_ratio": 0.82,
      "low_touches": 2,
      "range_pct": 25.1,
      "distribution": false
     },
-    "gaps": [
-     {
-      "date": "2026-12-03",
-      "pct": -2.0,
-      "direction": "down",
-      "kind": "runaway",
-      "filled": true
-     }
-    ],
+    "gaps": [],
     "false_breakout": null,
     "levels": [
      {
@@ -4539,12 +4852,12 @@
      },
      {
       "check": "P/E > 5",
-      "value": 16.149,
+      "value": 16.351,
       "ok": true
      },
      {
       "check": "P/B > 1",
-      "value": 3.2729,
+      "value": 3.3138,
       "ok": true
      },
      {
@@ -4579,7 +4892,7 @@
      },
      {
       "check": "Avg volume > min",
-      "value": 31609285.0,
+      "value": 31294090.0,
       "ok": true
      }
     ],
@@ -4590,8 +4903,8 @@
     "status": "NEEDS_REVIEW",
     "calc": {
      "industry": "footwear & accessories consumer cyclical",
-     "debt_to_mcap": 0.223,
-     "cash_to_mcap": 0.168,
+     "debt_to_mcap": 0.22,
+     "cash_to_mcap": 0.166,
      "method": "AAOIFI-подход; текущая капитализация вместо 36-мес. средней"
     },
     "reason": "доля процентного дохода (<5%) не проверяется автоматически; подтвердите вручную (Musaffa/Zoya/10-K) и добавьте в config halal.confirmed"
@@ -4599,7 +4912,7 @@
    "news": [
     {
      "ticker": "NKE",
-     "title": "What Led to this Downward Trajectory for Nike (NKE) Stock? - Yahoo Finance",
+     "title": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
@@ -4609,54 +4922,16 @@
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkNsMmZySmRnR2R1TnJITDEyNTFzaS1oWVpZVmlvN2dQUUk0ZWRROWx1VXlraGtycXdzR0x2LThwZ283MVN6SVA3dlRKRW5PSzhrWl9CeDAtMWlKbGcyTGUxOEZsWl9wRkVQU2d0TkpGd1M3eWZWYWtCZEVURkpKTkloam0xNTJUUXFBcFV1dzgwYkYwQlBZVzI0MDFkZw?oc=5"
+      "https://finance.yahoo.com/markets/stocks/article/nike-posts-weaker-than-expected-q2-earnings-reiterates-outlook-as-stock-sinks-further-214309759.html?.tsrc=rss"
      ],
-     "published": "2026-12-15T01:35:00+00:00",
-     "latency_min": 2899.6,
+     "published": "2026-12-17T21:40:09+00:00",
+     "latency_min": 199.4,
      "sentiment": "neutral",
-     "high_impact": false
+     "high_impact": true
     },
     {
      "ticker": "NKE",
-     "title": "Nike Q2 preview: What to expect (NKE) - Seeking Alpha",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "seekingalpha.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CQ1Fzc2wtekQ1WnlaNEgtRFd2aHBSM0d3bW5Ia2dNNnhSWnpVaEhOTG5Odl82akxSQVl1cGpNUGtOeUlCWjVES01rbmNKUkdSWHExdTllWm10NzI1UHBKTVB1WWRwWE1rMS1tLUJLclZJVjB6M2w0?oc=5"
-     ],
-     "published": "2026-12-16T18:01:54+00:00",
-     "latency_min": 472.7,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "NKE",
-     "title": "Post 2: How Moomoo AI Helps Me Analyze Nike (NKE) Stock - Moomoo",
-     "status": "UNCONFIRMED",
-     "red_flags": [
-      "нет источника уровня 1-2"
-     ],
-     "sources": [
-      "moomoo.com"
-     ],
-     "best_tier": 3,
-     "links": [
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdWVScUJCcFRHY2RpclJIQmpBdkJUY2prR2t6NUZHMXFiZkFWaktrQXVfY0xBWEcyMDM3eDd0eUVWd1RtQ3FLN2YxSkt6c1RabmZIT1F6VU9rcDJwZDdvbTVzQVhGY3lTMjhJel9BZFYyLVZ3eDdQcUtGODFwTW4wYzdjVmxKZmZ6Y0lobUcyTUNMbGtKZ2FEQlZrZldnVWVDR0E?oc=5"
-     ],
-     "published": "2026-12-13T15:22:36+00:00",
-     "latency_min": 4952.0,
-     "sentiment": "neutral",
-     "high_impact": false
-    },
-    {
-     "ticker": "NKE",
-     "title": "WWW or NKE: Which Is the Better Value Stock Right Now? - Yahoo Finance",
+     "title": "Nike has a China problem, a discount problem, and a much bigger turnaround problem",
      "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
@@ -4666,31 +4941,68 @@
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTWI4SjMxYTV3Y0ZmRURuUEdRa0l3eXNTMmZmWm5ydG9HTzctNWpJUjNlRlVET2J3YkhEU1ktZkRJcUhiRWxnOEYtX1BzTEd1YVlMUDhubk9OUm5nSE9EbGR0Q2FwYVhleWx0cHdxV0gxd2syQjVuSF95R1JJLUVYVzNuYWJYTWJJOTU3ZEJ6WmJxRnY4anc?oc=5",
-      "https://finance.yahoo.com/markets/stocks/articles/nke-better-value-stock-now-154003268.html?.tsrc=rss"
+      "https://finance.yahoo.com/markets/stocks/article/nike-has-a-china-problem-a-discount-problem-and-a-much-bigger-turnaround-problem-165148119.html?.tsrc=rss"
      ],
-     "published": "2026-12-16T15:40:03+00:00",
-     "latency_min": 614.5,
+     "published": "2026-12-17T16:51:48+00:00",
+     "latency_min": 487.8,
      "sentiment": "neutral",
      "high_impact": false
     },
     {
      "ticker": "NKE",
-     "title": "Dear Nike Stock Fans, Mark Your Calendars for December 17 - Barchart.com",
-     "status": "OUTDATED",
+     "title": "NKE Stock Drops After-Hours: ‘We Are Not Where We Want To Be,’ Says CFO After Q2 Earnings Disappoint",
+     "status": "UNCONFIRMED",
      "red_flags": [
       "нет источника уровня 1-2"
      ],
      "sources": [
-      "barchart.com"
+      "stocktwits.com"
      ],
      "best_tier": 3,
      "links": [
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWhjTGs5dnY1YVZKc0hBQ1k2alFWTV9NY3A1emhNanZoemp6STRKMWRzUEhaOUpTM2FUS2J1TTh1VXB3engtY2JkZmkzdDZ1bzlnUlRObHZZcVV6MkF2QXpFQXhiMEdWTXFnWThUaUtXaTdfY1gzSy1JM1YzNlVXUy14dlpTdG5sRzI5OFhzbGtPaFVuOHZwNUljYWQxNmRqd3c?oc=5"
+      "https://stocktwits.com/news-articles/markets/equity/nke-stock-drops-after-hours-we-are-not-where-we-want-to-be-says-cfo-after-q2-earnings-disappoint/cNdd5XmRa2C?.tsrc=rss"
      ],
-     "published": "2026-12-05T08:00:00+00:00",
-     "latency_min": 16914.6,
+     "published": "2026-12-18T00:27:39+00:00",
+     "latency_min": 31.9,
      "sentiment": "neutral",
+     "high_impact": true
+    },
+    {
+     "ticker": "NKE",
+     "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "thestreet.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://www.thestreet.com/latest-news/nike-nke-q2-2027-earnings-call-stock-updates?.tsrc=rss"
+     ],
+     "published": "2026-12-17T23:40:18+00:00",
+     "latency_min": 79.3,
+     "sentiment": "neutral",
+     "high_impact": true
+    },
+    {
+     "ticker": "NKE",
+     "title": "Nike Narrowly Misses Q2 Expectations as Multi-year Turnaround Persists",
+     "status": "UNCONFIRMED",
+     "red_flags": [
+      "нет источника уровня 1-2"
+     ],
+     "sources": [
+      "wwd.com"
+     ],
+     "best_tier": 3,
+     "links": [
+      "https://wwd.com/footwear-news/shoe-industry-news/nike-nke-q2-2027-earnings-miss-stock-price-1239504687/?.tsrc=rss"
+     ],
+     "published": "2026-12-17T22:00:36+00:00",
+     "latency_min": 179.0,
+     "sentiment": "bearish",
      "high_impact": false
     }
    ],
@@ -4701,20 +5013,20 @@
    "six": {
     "signal": 52,
     "halal": 16,
-    "momentum": 32,
+    "momentum": 35,
     "entry": 10,
-    "catalyst": 40,
-    "risk": 46,
-    "rank": 36.7
+    "catalyst": 30,
+    "risk": 70,
+    "rank": 38.5
    },
    "insider_buys_90d": 0
   }
  ],
  "meta": {
-  "generated_at": "2026-12-17T01:55:03.874302+00:00",
+  "generated_at": "2026-12-18T01:00:21.898008+00:00",
   "provider": {
    "ok": true,
-   "fetched_at": "2026-12-17T01:53:58.866521+00:00",
+   "fetched_at": "2026-12-18T00:57:28.685090+00:00",
    "tickers_ok": 40,
    "tickers_requested": 40,
    "provider": "yfinance (Yahoo Finance)",
@@ -4723,11 +5035,11 @@
    "url": "https://finance.yahoo.com"
   },
   "fx": {
-   "usdkzt": 467.4599914550781,
+   "usdkzt": 462.80999755859375,
    "source": "KZT=X (yfinance)"
   },
   "universe": 39,
   "analyzed": 39,
-  "deep": 12
+  "deep": 13
  }
 }
